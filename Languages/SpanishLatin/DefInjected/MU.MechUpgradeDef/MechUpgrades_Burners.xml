@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mini-burner -->
+  <MU_ChemfuelMiniBurner.label>Miniquemador</MU_ChemfuelMiniBurner.label>
+  <!-- EN: A chemfuel-powered mini-burner unit which can be installed into mechanoid. Generates a stream of flame from highly flammable chemfuel, that form flamming pools on the ground. The mini-burner unit requires refueling after every use. -->
+  <MU_ChemfuelMiniBurner.description>Miniquemador alimentado con biocombustible, instalable en un meca. Genera una corriente de llamas a partir de combustible químico altamente inflamable, formando charcos en llamas en el suelo. El miniquemador requiere repostar después de cada uso.</MU_ChemfuelMiniBurner.description>
+
+  <!-- EN: burner -->
+  <MU_ChemfuelBurner.label>Quemador</MU_ChemfuelBurner.label>
+  <!-- EN: A chemfuel-powered burner unit which can be installed into mechanoid. Generates a stream of flame from highly flammable chemfuel, that form flamming pools on the ground. The burner unit can be used twice before refueling. -->
+  <MU_ChemfuelBurner.description>Quemador alimentado con biocombustible, instalable en un meca. Genera una corriente de llamas a partir de combustible químico altamente inflamable, formando charcos en llamas en el suelo. Puede usarse dos veces antes de necesitar repostar.</MU_ChemfuelBurner.description>
+
+  <!-- EN: flamethrower -->
+  <MU_ChemfuelFlamethrower.label>Lanzallamas</MU_ChemfuelFlamethrower.label>
+  <!-- EN: A chemfuel-powered flamethrower unit which can be installed into mechanoid. Generates a long stream of flame from highly flammable chemfuel, that form flamming pools on the ground. The flamethrower unit can be used five times before refueling. -->
+  <MU_ChemfuelFlamethrower.description>Lanzallamas alimentado con biocombustible, instalable en un meca. Genera una larga corriente de llamas a partir de combustible químico altamente inflamable, formando charcos en llamas en el suelo. Puede usarse cinco veces antes de necesitar repostar.</MU_ChemfuelFlamethrower.description>
+
+</LanguageData>

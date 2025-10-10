@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Mechanoid upgrades -->
+  <MU_MechanoidUpgrades.label>Modificaciones mecanoides</MU_MechanoidUpgrades.label>
+  <!-- EN: All installed mechanoid upgrades can be seen in the “Upgrades” tab.\n\nResearch "basic upgrades" technology in the "mechanoid upgrades" research tab and build mech upgrader to install upgrades.\n\nEnemy mechs also can arrive upgraded, the amount of their upgrades can be changed in mod settings. -->
+  <MU_MechanoidUpgrades.helpText>Todas las modificaciones de mecanoides instaladas se pueden ver en la pestaña "Mejoras".\n\nInvestiga la tecnología "Mejoras básicas" en la pestaña de investigación "Mejoras de mecanoides" y construye una estación de modificaciones para instalar modificaciones en los mecanoides.\n\nLos mechas enemigos también pueden llegar mejorados; la cantidad de sus modificaciones se puede cambiar en la configuración del mod.</MU_MechanoidUpgrades.helpText>
+  
+  <!-- EN: Upgrades tab -->
+  <MU_MechUpgradeTab.label>Pestaña de mejoras</MU_MechUpgradeTab.label>
+  <!-- EN: In «Upgrades» tab you can see all installed upgrades and their characteristics. There you can also see the upgradability stat for a specific mechanoid. The number of upgrades that can be installed depends on it. Each upgrade requires a different upgradability, that can be found in its description.\n\nNot all upgrades can be installed on all mechanoids: some require a certain body size or other features. A list of mechanoids on which specific upgrade can be installed can be seen in its description. -->
+  <MU_MechUpgradeTab.helpText>En la pestaña «Mejoras» puedes ver todas las modificaciones instaladas y sus características. También puedes ver la cantidad de modificaciones de un mecanoide específico. La cantidad de modificaciones que se pueden instalar depende de ello. Cada mejora requiere una capacidad de modificación diferente, que puedes encontrar en su descripción. No todas las modificaciones se pueden instalar en todos los mecanoides: algunas requieren un tamaño corporal u otras características específicas. Puedes ver una lista de mecanoides en los que se puede instalar una modificación específica en su descripción.</MU_MechUpgradeTab.helpText>
+
+  <!-- EN: Upgrades installation -->
+  <MU_MechUpgrader.label>Instalación de modificaciones</MU_MechUpgrader.label>
+  <!-- EN: To upgrade your mechanoids you need to put them into mech upgrader and choose upgrades for installation by mechanitor.\n\nUpgrades should be in storage connected to upgrader to uae them.\n\nProcess will last for some time, but you can cancel it if you really need mech, all not installed upgrades will be put back into storages. -->
+  <MU_MechUpgrader.helpText>Para mejorar tus mecanoides, debes colocarlos en la estación de modificaciones y elegir las mejoras que el mecanizador instalará.\n\nLas modificaciones deben estar en un almacenamiento conectado a la estación de modificaciones para usarlas.\n\nEl proceso durará un tiempo, pero puedes cancelarlo si realmente necesitas el meca; todas las modificaciones no instaladas se volverán a colocar en los almacenamientos.</MU_MechUpgrader.helpText>
+
+</LanguageData>

@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<!-- Small -->
+	
+	<!-- EN: small mech armor tier A -->
+	<MU_MechArmor_Small_A.label>armadura pequeña de mecanoide clase A</MU_MechArmor_Small_A.label>
+	<!-- EN: Universal armor for a small mechanoid. Gives a small increase in protection against penetrating and crushing damage. -->
+	<MU_MechArmor_Small_A.description>Armadura universal para mecanoides pequeños. Proporciona un leve aumento de protección contra el daño penetrante y contundente.</MU_MechArmor_Small_A.description>
+
+	<!-- EN: small mech armor tier B -->
+	<MU_MechArmor_Small_B.label>armadura pequeña de mecanoide clase B</MU_MechArmor_Small_B.label>
+	<!-- EN: Universal armor for a small mechanoid. Gives a medium increase in protection against penetrating and crushing damage. -->
+	<MU_MechArmor_Small_B.description>Armadura universal para mecanoides pequeños. Proporciona un aumento moderado de protección contra el daño penetrante y contundente.</MU_MechArmor_Small_B.description>
+
+	<!-- EN: small mech armor tier C -->
+	<MU_MechArmor_Small_C.label>armadura pequeña de mecanoide clase C</MU_MechArmor_Small_C.label>
+	<!-- EN: Universal armor for a small mechanoid. Gives a large increase in protection against penetrating and crushing damage.\n\nAdvanced armor technology allows to reduce even non-reflected damage. -->
+	<MU_MechArmor_Small_C.description>Armadura universal para mecanoides pequeños. Proporciona un gran aumento de protección contra el daño penetrante y contundente.\n\nLa tecnología de blindaje avanzada permite reducir incluso el daño no reflejado.</MU_MechArmor_Small_C.description>
+
+	<!-- Medium -->
+
+	<!-- EN: medium mech armor tier A -->
+	<MU_MechArmor_Medium_A.label>armadura media de mecanoide clase A</MU_MechArmor_Medium_A.label>
+	<!-- EN: Universal armor for a medium mechanoid. Gives a small increase in protection against penetrating and crushing damage. -->
+	<MU_MechArmor_Medium_A.description>Armadura universal para mecanoides medianos. Proporciona un leve aumento de protección contra el daño penetrante y contundente.</MU_MechArmor_Medium_A.description>
+
+	<!-- EN: medium mech armor tier B -->
+	<MU_MechArmor_Medium_B.label>armadura media de mecanoide clase B</MU_MechArmor_Medium_B.label>
+	<!-- EN: Universal armor for a medium mechanoid. Gives a medium increase in protection against penetrating and crushing damage. -->
+	<MU_MechArmor_Medium_B.description>Armadura universal para mecanoides medianos. Proporciona un aumento moderado de protección contra el daño penetrante y contundente.</MU_MechArmor_Medium_B.description>
+
+	<!-- EN: medium mech armor tier C -->
+	<MU_MechArmor_Medium_C.label>armadura media de mecanoide clase C</MU_MechArmor_Medium_C.label>
+	<!-- EN: Universal armor for a medium mechanoid. Gives a large increase in protection against penetrating and crushing damage.\n\nAdvanced armor technology allows to reduce even non-reflected damage. -->
+	<MU_MechArmor_Medium_C.description>Armadura universal para mecanoides medianos. Proporciona un gran aumento de protección contra el daño penetrante y contundente.\n\nLa tecnología de blindaje avanzada permite reducir incluso el daño no reflejado.</MU_MechArmor_Medium_C.description>
+
+	<!-- Large -->
+
+	<!-- EN: large mech armor tier A -->
+	<MU_MechArmor_Large_A.label>armadura grande de mecanoide clase A</MU_MechArmor_Large_A.label>
+	<!-- EN: Universal armor for a large mechanoid. Gives a small increase in protection against penetrating and crushing damage. -->
+	<MU_MechArmor_Large_A.description>Armadura universal para mecanoides grandes. Proporciona un leve aumento de protección contra el daño penetrante y contundente.</MU_MechArmor_Large_A.description>
+
+	<!-- EN: large mech armor tier B -->
+	<MU_MechArmor_Large_B.label>armadura grande de mecanoide clase B</MU_MechArmor_Large_B.label>
+	<!-- EN: Universal armor for a large mechanoid. Gives a medium increase in protection against penetrating and crushing damage. -->
+	<MU_MechArmor_Large_B.description>Armadura universal para mecanoides grandes. Proporciona un aumento moderado de protección contra el daño penetrante y contundente.</MU_MechArmor_Large_B.description>
+
+	<!-- EN: large mech armor tier C -->
+	<MU_MechArmor_Large_C.label>armadura grande de mecanoide clase C</MU_MechArmor_Large_C.label>
+	<!-- EN: Universal armor for a large mechanoid. Gives a large increase in protection against penetrating and crushing damage.\n\nAdvanced armor technology allows to reduce even non-reflected damage. -->
+	<MU_MechArmor_Large_C.description>Armadura universal para mecanoides grandes. Proporciona un gran aumento de protección contra el daño penetrante y contundente.\n\nLa tecnología de blindaje avanzada permite reducir incluso el daño no reflejado.</MU_MechArmor_Large_C.description>
+
+	<!-- Ultra large -->
+
+	<!-- EN: ultra large mech armor tier A -->
+	<MU_MechArmor_UltraLarge_A.label>armadura ultragrande de mecanoide clase A</MU_MechArmor_UltraLarge_A.label>
+	<!-- EN: Universal armor for an ultra large mechanoid. Gives a small increase in protection against penetrating and crushing damage. -->
+	<MU_MechArmor_UltraLarge_A.description>Armadura universal para mecanoides ultragrandes. Proporciona un leve aumento de protección contra el daño penetrante y contundente.</MU_MechArmor_UltraLarge_A.description>
+
+	<!-- EN: ultra large mech armor tier B -->
+	<MU_MechArmor_UltraLarge_B.label>armadura ultragrande de mecanoide clase B</MU_MechArmor_UltraLarge_B.label>
+	<!-- EN: Universal armor for an ultra large mechanoid. Gives a medium increase in protection against penetrating and crushing damage. -->
+	<MU_MechArmor_UltraLarge_B.description>Armadura universal para mecanoides ultragrandes. Proporciona un aumento moderado de protección contra el daño penetrante y contundente.</MU_MechArmor_UltraLarge_B.description>
+
+	<!-- EN: ultra large mech armor tier C -->
+	<MU_MechArmor_UltraLarge_C.label>armadura ultragrande de mecanoide clase C</MU_MechArmor_UltraLarge_C.label>
+	<!-- EN: Universal armor for an ultra large mechanoid. Gives a large increase in protection against penetrating and crushing damage.\n\nAdvanced armor technology allows to reduce even non-reflected damage. -->
+	<MU_MechArmor_UltraLarge_C.description>Armadura universal para mecanoides ultragrandes. Proporciona un gran aumento de protección contra el daño penetrante y contundente.\n\nLa tecnología de blindaje avanzada permite reducir incluso el daño no reflejado.</MU_MechArmor_UltraLarge_C.description>
+
+</LanguageData>

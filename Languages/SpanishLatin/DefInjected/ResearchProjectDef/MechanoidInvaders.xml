@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	
+	<!-- EN: system merger -->
+	<MU_SystemMerger.label>fusionador de sistemas</MU_SystemMerger.label>
+	<!-- EN: Create devices that can merge mechanoid systems, enhancing various characteristics. -->
+	<MU_SystemMerger.description>Fabricación de dispositivos que permiten a los mecanoides fusionar sus sistemas, mejorando diversas características.</MU_SystemMerger.description>
+
+</LanguageData>

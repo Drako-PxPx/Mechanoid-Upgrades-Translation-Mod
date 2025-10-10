@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<!-- EN: unfinished mechanoid upgrade -->
+	<MU_UnfinishedUpgrade_Misc.label>mejora de mecanoide sin terminar</MU_UnfinishedUpgrade_Misc.label>
+	<!-- EN: An unfinished mechanoid upgrade. -->
+	<MU_UnfinishedUpgrade_Misc.description>Una mejora de mecanoide en proceso de fabricación.</MU_UnfinishedUpgrade_Misc.description>
+
+	<!-- EN: unfinished mechanoid chip -->
+	<MU_UnfinishedUpgrade_Chip.label>chip de mecanoide sin terminar</MU_UnfinishedUpgrade_Chip.label>
+	<!-- EN: An unfinished mechanoid upgrade chip. -->
+	<MU_UnfinishedUpgrade_Chip.description>Un chip de mejora de mecanoide en proceso de fabricación.</MU_UnfinishedUpgrade_Chip.description>
+
+	<!-- EN: unfinished mechanoid module -->
+	<MU_UnfinishedUpgrade_Module.label>módulo de mecanoide sin terminar</MU_UnfinishedUpgrade_Module.label>
+	<!-- EN: An unfinished mechanoid module. -->
+	<MU_UnfinishedUpgrade_Module.description>Un módulo de mecanoide en proceso de fabricación.</MU_UnfinishedUpgrade_Module.description>
+
+	<!-- EN: unfinished mechanoid shield -->
+	<MU_UnfinishedUpgrade_Shield.label>escudo de mecanoide sin terminar</MU_UnfinishedUpgrade_Shield.label>
+	<!-- EN: An unfinished mechanoid shield. -->
+	<MU_UnfinishedUpgrade_Shield.description>Un escudo de mecanoide en proceso de fabricación.</MU_UnfinishedUpgrade_Shield.description>
+
+	<!-- EN: unfinished small mecharmor -->
+	<MU_UnfinishedUpgrade_Armor_Small.label>armadura pequeña de mecanoide sin terminar</MU_UnfinishedUpgrade_Armor_Small.label>
+	<!-- EN: An unfinished mechanoid armor. -->
+	<MU_UnfinishedUpgrade_Armor_Small.description>Una armadura pequeña de mecanoide en proceso de fabricación.</MU_UnfinishedUpgrade_Armor_Small.description>
+
+	<!-- EN: unfinished medium mecharmor -->
+	<MU_UnfinishedUpgrade_Armor_Medium.label>armadura media de mecanoide sin terminar</MU_UnfinishedUpgrade_Armor_Medium.label>
+	<!-- EN: An unfinished mechanoid armor. -->
+	<MU_UnfinishedUpgrade_Armor_Medium.description>Una armadura media de mecanoide en proceso de fabricación.</MU_UnfinishedUpgrade_Armor_Medium.description>
+
+	<!-- EN: unfinished large mecharmor -->
+	<MU_UnfinishedUpgrade_Armor_Large.label>armadura grande de mecanoide sin terminar</MU_UnfinishedUpgrade_Armor_Large.label>
+	<!-- EN: An unfinished mechanoid armor. -->
+	<MU_UnfinishedUpgrade_Armor_Large.description>Una armadura grande de mecanoide en proceso de fabricación.</MU_UnfinishedUpgrade_Armor_Large.description>
+
+	<!-- EN: unfinished ultra large mecharmor -->
+	<MU_UnfinishedUpgrade_Armor_UltraLarge.label>armadura ultragrande de mecanoide sin terminar</MU_UnfinishedUpgrade_Armor_UltraLarge.label>
+	<!-- EN: An unfinished mechanoid armor. -->
+	<MU_UnfinishedUpgrade_Armor_UltraLarge.description>Una armadura ultragrande de mecanoide en proceso de fabricación.</MU_UnfinishedUpgrade_Armor_UltraLarge.description>
+
+</LanguageData>

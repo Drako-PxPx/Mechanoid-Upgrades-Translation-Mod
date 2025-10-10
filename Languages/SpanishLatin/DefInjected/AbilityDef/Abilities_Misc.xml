@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: shield boost -->
+  <MU_ShieldBoost.label>Aumento de escudo</MU_ShieldBoost.label>
+  <!-- EN: Use the shield booster to enhance mechanoid shield, making it much more durable for a short period of time.\n\nThe effect scales based on mechanoid body size. -->
+  <MU_ShieldBoost.description>Usa el potenciador de escudo para mejorar el escudo mecanoide, haciéndolo mucho más duradero por un corto período de tiempo.\n\nEl efecto se escala según el tamaño del cuerpo mecanoide.</MU_ShieldBoost.description>
+
+  <!-- EN: jump launcher -->
+  <MU_JumpLauncher.label>Propulsor</MU_JumpLauncher.label>
+  <!-- EN: Jump to a distant location using a jump launcher. -->
+  <MU_JumpLauncher.description>Salta a una ubicación distante usando un propulsor de salto.</MU_JumpLauncher.description>
+  
+  <!-- EN: use medicine kit -->
+  <MU_MedicineKit.label>Kit Médico</MU_MedicineKit.label>
+  <!-- EN: Use installed medical kit to tend wounds of living creature. -->
+  <MU_MedicineKit.description>Usa un kit médico instalado para atender a heridas de criaturas vivas</MU_MedicineKit.description>
+
+</LanguageData>

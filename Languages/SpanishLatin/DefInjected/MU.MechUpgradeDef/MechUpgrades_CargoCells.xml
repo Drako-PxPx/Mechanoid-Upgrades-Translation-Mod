@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: small cargo cell -->
+  <MU_CargoCell_Small.label>Célula de carga pequeña</MU_CargoCell_Small.label>
+  <!-- EN: Small cargo cell that can be installed in mechanoid. Increases carried weight, but also affects energy consumption. -->
+  <MU_CargoCell_Small.description>Célula de carga pequeña que puede instalarse en un meca. Aumenta el peso que puede transportar, pero también incrementa el consumo de energía.</MU_CargoCell_Small.description>
+
+  <!-- EN: double cargo cell -->
+  <MU_CargoCell_Double.label>Célula de carga doble</MU_CargoCell_Double.label>
+  <!-- EN: Two small cargo cells that can be installed in mechanoid. Increase carried weight, but also affects energy consumption. -->
+  <MU_CargoCell_Double.description>Dos células de carga pequeñas que pueden instalarse en un meca. Aumentan el peso que puede transportar, pero también incrementan el consumo de energía.</MU_CargoCell_Double.description>
+
+  <!-- EN: large cargo cell -->
+  <MU_CargoCell_Large.label>Célula de carga grande</MU_CargoCell_Large.label>
+  <!-- EN: Large cargo cell that can be installed in mechanoid. Increases carried weight, but also affects energy consumption. -->
+  <MU_CargoCell_Large.description>Célula de carga grande que puede instalarse en un meca. Aumenta el peso que puede transportar, pero también incrementa el consumo de energía.</MU_CargoCell_Large.description>
+
+</LanguageData>

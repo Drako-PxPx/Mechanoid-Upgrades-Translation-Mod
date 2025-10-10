@@ -1,0 +1,152 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: B tier chip to A tier -->
+  <MU_ImproveChipTierB.label>Chip de clase B a clase A</MU_ImproveChipTierB.label>
+  <!-- EN: Improve B tier chip to A tier chip.\n\nYields 50 silver, 1 basic and 1 advanced component. -->
+  <MU_ImproveChipTierB.description>Mejorar chip de clase B a clase A.\n\nProporciona: 50 plata, 1 componente básico y 1 componente avanzado.</MU_ImproveChipTierB.description>
+  <!-- EN: Loading upgrades fabricator. -->
+  <MU_ImproveChipTierB.jobString>Cargando el actualizador de módulos.</MU_ImproveChipTierB.jobString>
+
+  <!-- EN: C tier chip to B tier -->
+  <MU_ImproveChipTierC.label>Chip de clase C a clase B</MU_ImproveChipTierC.label>
+  <!-- EN: Improve C tier chip to B tier chip.\n\nYields 5 steel. -->
+  <MU_ImproveChipTierC.description>Mejorar chip de clase C a clase B.\n\nProporciona: 5 acero.</MU_ImproveChipTierC.description>
+  <!-- EN: Loading upgrades fabricator. -->
+  <MU_ImproveChipTierC.jobString>Cargando el actualizador de módulos.</MU_ImproveChipTierC.jobString>
+
+  <!-- EN: B tier large armor to A tier -->
+  <MU_ImproveLargeArmorTierB.label>Armadura grande clase B a clase A</MU_ImproveLargeArmorTierB.label>
+  <!-- EN: Improve B tier large armor to A tier large armor.\n\nYields 30 steel, 1 basic and 1 advanced component. -->
+  <MU_ImproveLargeArmorTierB.description>Mejorar armadura grande clase B a clase A.\n\nProporciona: 30 acero, 1 componente básico y 1 componente avanzado.</MU_ImproveLargeArmorTierB.description>
+  <!-- EN: Loading upgrades fabricator. -->
+  <MU_ImproveLargeArmorTierB.jobString>Cargando el actualizador de módulos.</MU_ImproveLargeArmorTierB.jobString>
+
+  <!-- EN: C tier large armor to B tier -->
+  <MU_ImproveLargeArmorTierC.label>Armadura grande clase C a clase B</MU_ImproveLargeArmorTierC.label>
+  <!-- EN: Improve C tier large armor to B tier large armor.\n\nYields 1 basic component. -->
+  <MU_ImproveLargeArmorTierC.description>Mejorar armadura grande clase C a clase B.\n\nProporciona: 1 componente básico.</MU_ImproveLargeArmorTierC.description>
+  <!-- EN: Loading upgrades fabricator. -->
+  <MU_ImproveLargeArmorTierC.jobString>Cargando el actualizador de módulos.</MU_ImproveLargeArmorTierC.jobString>
+
+  <!-- EN: B tier large shield to A tier -->
+  <MU_ImproveLargeShieldTierB.label>Escudo grande clase B a clase A</MU_ImproveLargeShieldTierB.label>
+  <!-- EN: Improve B tier large shield to A tier large shield.\n\nYields 3 basic components. -->
+  <MU_ImproveLargeShieldTierB.description>Mejorar escudo grande clase B a clase A.\n\nProporciona: 3 componentes básicos.</MU_ImproveLargeShieldTierB.description>
+  <!-- EN: Loading upgrades fabricator. -->
+  <MU_ImproveLargeShieldTierB.jobString>Cargando el actualizador de módulos.</MU_ImproveLargeShieldTierB.jobString>
+
+  <!-- EN: C tier large shield to B tier -->
+  <MU_ImproveLargeShieldTierC.label>Escudo grande clase C a clase B</MU_ImproveLargeShieldTierC.label>
+  <!-- EN: Improve C tier large shield to B tier large shield.\n\nYields 1 basic component. -->
+  <MU_ImproveLargeShieldTierC.description>Mejorar escudo grande clase C a clase B.\n\nProporciona: 1 componente básico.</MU_ImproveLargeShieldTierC.description>
+  <!-- EN: Loading upgrades fabricator. -->
+  <MU_ImproveLargeShieldTierC.jobString>Cargando el actualizador de módulos.</MU_ImproveLargeShieldTierC.jobString>
+
+  <!-- EN: B tier medium armor to A tier -->
+  <MU_ImproveMediumArmorTierB.label>Armadura mediana clase B a clase A</MU_ImproveMediumArmorTierB.label>
+  <!-- EN: Improve B tier medium armor to A tier medium armor.\n\nYields 30 steel, 3 basic and 1 advanced component. -->
+  <MU_ImproveMediumArmorTierB.description>Mejorar armadura mediana clase B a clase A.\n\nProporciona: 30 acero, 3 componentes básicos y 1 componente avanzado.</MU_ImproveMediumArmorTierB.description>
+  <!-- EN: Loading upgrades fabricator. -->
+  <MU_ImproveMediumArmorTierB.jobString>Cargando el actualizador de módulos.</MU_ImproveMediumArmorTierB.jobString>
+
+  <!-- EN: C tier medium armor to B tier -->
+  <MU_ImproveMediumArmorTierC.label>Armadura mediana clase C a clase B</MU_ImproveMediumArmorTierC.label>
+  <!-- EN: Improve C tier medium armor to B tier medium armor. -->
+  <MU_ImproveMediumArmorTierC.description>Mejorar armadura mediana clase C a clase B.\n\nNo proporciona materiales.</MU_ImproveMediumArmorTierC.description>
+  <!-- EN: Loading upgrades fabricator. -->
+  <MU_ImproveMediumArmorTierC.jobString>Cargando el actualizador de módulos.</MU_ImproveMediumArmorTierC.jobString>
+
+  <!-- EN: B tier medium shield to A tier -->
+  <MU_ImproveMediumShieldTierB.label>Escudo mediano clase B a clase A</MU_ImproveMediumShieldTierB.label>
+  <!-- EN: Improve B tier medium shield to A tier medium shield.\n\nYields 10 steel and 1 advanced component. -->
+  <MU_ImproveMediumShieldTierB.description>Mejorar escudo mediano clase B a clase A.\n\nProporciona: 10 acero y 1 componente avanzado.</MU_ImproveMediumShieldTierB.description>
+  <!-- EN: Loading upgrades fabricator. -->
+  <MU_ImproveMediumShieldTierB.jobString>Cargando el actualizador de módulos.</MU_ImproveMediumShieldTierB.jobString>
+
+  <!-- EN: C tier medium shield to B tier -->
+  <MU_ImproveMediumShieldTierC.label>Escudo mediano clase C a clase B</MU_ImproveMediumShieldTierC.label>
+  <!-- EN: Improve C tier medium shield to B tier medium shield. -->
+  <MU_ImproveMediumShieldTierC.description>Mejorar escudo mediano clase C a clase B.\n\nNo proporciona materiales.</MU_ImproveMediumShieldTierC.description>
+  <!-- EN: Loading upgrades fabricator. -->
+  <MU_ImproveMediumShieldTierC.jobString>Cargando el actualizador de módulos.</MU_ImproveMediumShieldTierC.jobString>
+
+  <!-- EN: B tier module to A tier -->
+  <MU_ImproveModuleTierB.label>Módulo clase B a clase A</MU_ImproveModuleTierB.label>
+  <!-- EN: Improve B tier module to A tier module.\n\nYields 20 steel, 1 basic and 1 advanced component. -->
+  <MU_ImproveModuleTierB.description>Mejorar módulo clase B a clase A.\n\nProporciona: 20 acero, 1 componente básico y 1 componente avanzado.</MU_ImproveModuleTierB.description>
+  <!-- EN: Loading upgrades fabricator. -->
+  <MU_ImproveModuleTierB.jobString>Cargando el actualizador de módulos.</MU_ImproveModuleTierB.jobString>
+
+  <!-- EN: C tier module to B tier -->
+  <MU_ImproveModuleTierC.label>Módulo clase C a clase B</MU_ImproveModuleTierC.label>
+  <!-- EN: Improve C tier module to B tier module. -->
+  <MU_ImproveModuleTierC.description>Mejorar módulo clase C a clase B.\n\nNo proporciona materiales.</MU_ImproveModuleTierC.description>
+  <!-- EN: Loading upgrades fabricator. -->
+  <MU_ImproveModuleTierC.jobString>Cargando el actualizador de módulos.</MU_ImproveModuleTierC.jobString>
+
+  <!-- EN: B tier small armor to A tier -->
+  <MU_ImproveSmallArmorTierB.label>Armadura pequeña clase B a clase A</MU_ImproveSmallArmorTierB.label>
+  <!-- EN: Improve B tier small armor to A tier small armor.\n\nYields 30 steel, 1 basic and 1 advanced component. -->
+  <MU_ImproveSmallArmorTierB.description>Mejorar armadura pequeña clase B a clase A.\n\nProporciona: 30 acero, 1 componente básico y 1 componente avanzado.</MU_ImproveSmallArmorTierB.description>
+  <!-- EN: Loading upgrades fabricator. -->
+  <MU_ImproveSmallArmorTierB.jobString>Cargando el actualizador de módulos.</MU_ImproveSmallArmorTierB.jobString>
+
+  <!-- EN: C tier small armor to B tier -->
+  <MU_ImproveSmallArmorTierC.label>Armadura pequeña clase C a clase B</MU_ImproveSmallArmorTierC.label>
+  <!-- EN: Improve C tier small armor to B tier small armor. -->
+  <MU_ImproveSmallArmorTierC.description>Mejorar armadura pequeña clase C a clase B.\n\nNo proporciona materiales.</MU_ImproveSmallArmorTierC.description>
+  <!-- EN: Loading upgrades fabricator. -->
+  <MU_ImproveSmallArmorTierC.jobString>Cargando el actualizador de módulos.</MU_ImproveSmallArmorTierC.jobString>
+
+  <!-- EN: B tier small shield to A tier -->
+  <MU_ImproveSmallShieldTierB.label>Escudo pequeño clase B a clase A</MU_ImproveSmallShieldTierB.label>
+  <!-- EN: Improve B tier small armor to A tier small shield.\n\nYields 20 steel, 1 basic and 1 advanced component. -->
+  <MU_ImproveSmallShieldTierB.description>Mejorar escudo pequeño clase B a clase A.\n\nProporciona: 20 acero, 1 componente básico y 1 componente avanzado.</MU_ImproveSmallShieldTierB.description>
+  <!-- EN: Loading upgrades fabricator. -->
+  <MU_ImproveSmallShieldTierB.jobString>Cargando el actualizador de módulos.</MU_ImproveSmallShieldTierB.jobString>
+
+  <!-- EN: C tier small shield to B tier -->
+  <MU_ImproveSmallShieldTierC.label>Escudo pequeño clase C a clase B</MU_ImproveSmallShieldTierC.label>
+  <!-- EN: Improve C tier small shield to B tier small shield.\n\nYields 1 basic component. -->
+  <MU_ImproveSmallShieldTierC.description>Mejorar escudo pequeño clase C a clase B.\n\nProporciona: 1 componente básico.</MU_ImproveSmallShieldTierC.description>
+  <!-- EN: Loading upgrades fabricator. -->
+  <MU_ImproveSmallShieldTierC.jobString>Cargando el actualizador de módulos.</MU_ImproveSmallShieldTierC.jobString>
+
+  <!-- EN: B tier ultra large armor to A tier -->
+  <MU_ImproveUltraArmorTierB.label>Armadura ultrapesada clase B a clase A</MU_ImproveUltraArmorTierB.label>
+  <!-- EN: Improve B tier ultra large armor to A tier ultra large armor.\n\nYields 40 steel, 2 basic and 1 advanced component. -->
+  <MU_ImproveUltraArmorTierB.description>Mejorar armadura ultrapesada clase B a clase A.\n\nProporciona: 40 acero, 2 componentes básicos y 1 componente avanzado.</MU_ImproveUltraArmorTierB.description>
+  <!-- EN: Loading upgrades fabricator. -->
+  <MU_ImproveUltraArmorTierB.jobString>Cargando el actualizador de módulos.</MU_ImproveUltraArmorTierB.jobString>
+
+  <!-- EN: C tier ultra large armor to B tier -->
+  <MU_ImproveUltraLargeArmorTierC.label>Armadura ultrapesada clase C a clase B</MU_ImproveUltraLargeArmorTierC.label>
+  <!-- EN: Improve C tier ultra large armor to B tier ultra large armor. -->
+  <MU_ImproveUltraLargeArmorTierC.description>Mejorar armadura ultrapesada clase C a clase B.\n\nNo proporciona materiales.</MU_ImproveUltraLargeArmorTierC.description>
+  <!-- EN: Loading upgrades fabricator. -->
+  <MU_ImproveUltraLargeArmorTierC.jobString>Cargando el actualizador de módulos.</MU_ImproveUltraLargeArmorTierC.jobString>
+
+
+  <!-- EN: make mechanoid frag grenades x10 -->
+  <MU_MakeFragGrenade.label>fabricar granadas de fragmentación mecanoide x10</MU_MakeFragGrenade.label>
+  <!-- EN: Craft 10 mechanoid frag grenades. -->
+  <MU_MakeFragGrenade.description>Fabricar 10 granadas de fragmentación para mecanoides.</MU_MakeFragGrenade.description>
+  <!-- EN: Making frag grenades. -->
+  <MU_MakeFragGrenade.jobString>Fabricando granadas de fragmentación para mecanoides</MU_MakeFragGrenade.jobString>
+
+  <!-- EN: make mechanoid incendiary grenades x10 -->
+  <MU_MakeIncendiaryGrenade.label>fabricar granadas incendiarias mecanoide x10</MU_MakeIncendiaryGrenade.label>
+  <!-- EN: Craft 10 mechanoid incendiary grenades. -->
+  <MU_MakeIncendiaryGrenade.description>Fabricar 10 granadas incendiarias para mecanoides.</MU_MakeIncendiaryGrenade.description>
+  <!-- EN: Making incendiary grenades. -->
+  <MU_MakeIncendiaryGrenade.jobString>Fabricando granadas incendiarias para mecanoides</MU_MakeIncendiaryGrenade.jobString>
+
+  <!-- EN: make mechanoid EMP grenades x10 -->
+  <MU_MakeEMPGrenade.label>fabricar granadas EMP mecanoide x10</MU_MakeEMPGrenade.label>
+  <!-- EN: Craft 10 mechanoid EMP grenades. -->
+  <MU_MakeEMPGrenade.description>Fabricar 10 granadas EMP para mecanoides.</MU_MakeEMPGrenade.description>
+  <!-- EN: Making EMP grenades. -->
+  <MU_MakeEMPGrenade.jobString>Fabricando granadas EMP para mecanoides</MU_MakeEMPGrenade.jobString>
+  
+</LanguageData>

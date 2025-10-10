@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: mechanoid frag grenade -->
+  <MU_Weapon_Grenade_Frag.label>granada de fragmentación mecanoide</MU_Weapon_Grenade_Frag.label>
+  <!-- EN: An advanced frag grenade designed to be used by mechanoids.\nStill can be used by humans. -->
+  <MU_Weapon_Grenade_Frag.description>Granada de fragmentación avanzada diseñada para ser usada por mecanoides.\nAún puede ser utilizada por humanos.</MU_Weapon_Grenade_Frag.description>
+  <!-- EN: throw frag grenade -->
+  <MU_Weapon_Grenade_Frag.verbs.throw_frag_grenade.label>lanzar granada de fragmentación mecanoide</MU_Weapon_Grenade_Frag.verbs.throw_frag_grenade.label>
+
+  <!-- EN: mechanoid frag grenade -->
+  <MU_Proj_Grenade_Frag.label>granada de fragmentación mecanoide</MU_Proj_Grenade_Frag.label>
+
+  <!-- EN: mechanoid incendiary grenade -->
+  <MU_Weapon_Grenade_Incendiary.label>granada incendiaria mecanoide</MU_Weapon_Grenade_Incendiary.label>
+  <!-- EN: An advanced frag grenade designed to be used by mechanoids.\nStill can be used by humans. -->
+  <MU_Weapon_Grenade_Incendiary.description>Granada incendiaria avanzada diseñada para ser usada por mecanoides.\nAún puede ser utilizada por humanos.</MU_Weapon_Grenade_Incendiary.description>
+  <!-- EN: throw incendiary grenade -->
+  <MU_Weapon_Grenade_Incendiary.verbs.throw_incendiary_grenade.label>lanzar granada incendiaria mecanoide</MU_Weapon_Grenade_Incendiary.verbs.throw_incendiary_grenade.label>
+
+  <!-- EN: mechanoid incendiary grenade -->
+  <MU_Proj_Grenade_Incendiary.label>granada incendiaria mecanoide</MU_Proj_Grenade_Incendiary.label>
+
+  <!-- EN: mechanoid EMP grenade -->
+  <MU_Weapon_Grenade_EMP.label>granada EMP mecanoide</MU_Weapon_Grenade_EMP.label>
+  <!-- EN: An advanced EMP grenade designed to be used by mechanoids.\nStill can be used by humans. -->
+  <MU_Weapon_Grenade_EMP.description>Granada EMP avanzada diseñada para ser usada por mecanoides.\nAún puede ser utilizada por humanos.</MU_Weapon_Grenade_EMP.description>
+  <!-- EN: throw EMP grenade -->
+  <MU_Weapon_Grenade_EMP.verbs.throw_EMP_grenade.label>lanzar granada EMP mecanoide</MU_Weapon_Grenade_EMP.verbs.throw_EMP_grenade.label>
+
+  <!-- EN: mechanoid EMP grenade -->
+  <MU_Proj_Grenade_EMP.label>granada EMP mecanoide</MU_Proj_Grenade_EMP.label>
+
+  
+</LanguageData>

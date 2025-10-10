@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+   
+	<!-- EN: firefoam pop pack -->
+	<MU_FirefoamPopPack.label>mochila de espuma ignifuga</MU_FirefoamPopPack.label>
+	<!-- EN: A utility pack for mechanoid. When triggered, a burst of fire-retardant foam is released, covering a wide circle around its wearer. -->
+	<MU_FirefoamPopPack.description>Mochila utilitaria para mecanoides. Al activarse, libera una rafaga de espuma ignifuga que cubre un amplio radio alrededor del portador.</MU_FirefoamPopPack.description>
+
+	<!-- EN: smoke pop pack -->
+	<MU_SmokePopPack.label>mochila de humo defensivo</MU_SmokePopPack.label>
+	<!-- EN: A utility pack for mechanoid. When activated, it will release a cloud of smoke, obscuring incoming shots and preventing turrets from locking on. -->
+	<MU_SmokePopPack.description>Mochila utilitaria para mecanoides equipada con un dispositivo pirotecnico que genera una densa nube de humo al activarse, ocultando al portador y evitando que las torretas puedan fijar el objetivo.</MU_SmokePopPack.description>
+
+	<!-- EN: command pack -->
+	<MU_CommandPack.label>mochila de mando</MU_CommandPack.label>
+	<!-- EN: A utility pack for mechanoid that rebroadcast mechanitor command signals, creating additional control area. -->
+	<MU_CommandPack.description>Mochila utilitaria para mecanoides que capta y retransmite las señales de mando del mecanitor, ampliando el area de control.</MU_CommandPack.description>
+
+</LanguageData>

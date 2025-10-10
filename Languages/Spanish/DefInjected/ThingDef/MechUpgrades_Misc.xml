@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<!-- EN: frequency amplifier -->
+	<MU_FrequencyAmplifier.label>amplificador de frecuencia</MU_FrequencyAmplifier.label>
+	<!-- EN: Amplifier for mechanoid graser generator. Increases beam density and focusing speed, but consumes significant additional energy. -->
+	<MU_FrequencyAmplifier.description>Amplificador para generador de concentrador láser. Aumenta la densidad del haz y la velocidad de enfoque, pero consume una cantidad significativa de energía adicional.</MU_FrequencyAmplifier.description>
+	
+	<!-- EN: shield booster -->
+	<MU_ShieldBooster.label>amplificador de escudo</MU_ShieldBooster.label>
+	<!-- EN: An advanced discharger device that allow to conduct large amount of energy in the shield system, making it much more durable to damage for a short period of time.\n\nThe main conductor gets overload when device is active, so it requires components for recharging.\n\nThe effect scales based on mechanoid body size. -->
+	<MU_ShieldBooster.description>Dispositivo de descarga avanzada que permite canalizar grandes cantidades de energía hacia el sistema de escudo, haciéndolo mucho más resistente al daño durante un corto periodo de tiempo.\n\nEl conductor principal se sobrecarga mientras el dispositivo está activo, por lo que requiere componentes para recargarse.\n\nEl efecto se ajusta según el tamaño del cuerpo del mecanoide.</MU_ShieldBooster.description>
+
+	<!-- EN: reinforced leg actuators -->
+	<MU_LegActuators.label>actuadores de piernas reforzados</MU_LegActuators.label>
+	<!-- EN: Reinforced leg actuators for ultraheavy mechanoid. Greatly increase movement speed. -->
+	<MU_LegActuators.description>Actuadores de piernas reforzados para mecanoides ultrapesados. Aumentan considerablemente la velocidad de movimiento.</MU_LegActuators.description>
+
+	<!-- EN: mech booster -->
+	<MU_MechBooster.label>amplificador mecanoides</MU_MechBooster.label>
+	<!-- EN: A remote energy and computation enhancement device. Can be installed into mechanoid. Any friendly mechanoids in its effect radius will move and work faster. -->
+	<MU_MechBooster.description>Dispositivo remoto de mejora energética y computacional. Puede instalarse en un mecanoide. Todos los mecanoides aliados dentro de su radio de efecto se moverán y trabajarán más rápido.</MU_MechBooster.description>
+
+	<!-- EN: command tower -->
+	<MU_CommandTower.label>torre de mando</MU_CommandTower.label>
+	<!-- EN: A special tower for mechanoid that rebroadcast mechanitor command signals, creating additional large control area. -->
+	<MU_CommandTower.description>Torre equipada con un sistema especial que capta y retransmite las señales del mecanitor, ampliando considerablemente la zona de control.</MU_CommandTower.description>
+
+	<!-- EN: urchin mini-gestator -->
+	<MU_UrchinSpawner.label>mini-gestador</MU_UrchinSpawner.label>
+	<!-- EN: A mini-gestator unit which can create war urchins. Require steel for gestation. -->
+	<MU_UrchinSpawner.description>Unidad de gestación compacta diseñada para instalarse en un mecanoide. Crea erizos de guerra, pero requiere acero para el proceso de gestación.</MU_UrchinSpawner.description>
+
+	<!-- EN: jump launcher -->
+	<MU_JumpLauncher.label>propulsor</MU_JumpLauncher.label>
+	<!-- EN: Jump launcher that allows to jump to a distant location. -->
+	<MU_JumpLauncher.description>Dispositivo de salto que permite desplazarse rápidamente a una ubicación lejana.</MU_JumpLauncher.description>
+
+	<!-- EN: medicine kit -->
+	<MU_MedicineKit.label>botiquín médico</MU_MedicineKit.label>
+	<!-- EN: A first aid kit that can be installed in mechanoid. Can be used to tend living creatures. -->
+	<MU_MedicineKit.description>Botiquín de primeros auxilios que puede instalarse en un mecanoide. Permite atender rápidamente a criaturas vivas, aunque con eficacia limitada.</MU_MedicineKit.description>
+
+</LanguageData>

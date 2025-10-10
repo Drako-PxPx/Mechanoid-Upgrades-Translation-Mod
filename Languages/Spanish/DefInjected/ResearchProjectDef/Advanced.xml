@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<!-- EN: advanced upgrades -->
+	<MU_AdvancedUpgrades.label>mejoras avanzadas</MU_AdvancedUpgrades.label>
+	<!-- EN: Create and install advanced upgrades for mechanoids. -->
+	<MU_AdvancedUpgrades.description>Crear e instalar mejoras avanzadas para mecanoides.</MU_AdvancedUpgrades.description>
+
+	<!-- EN: MU_AdvancedChips -->
+	<MU_AdvancedChips.label>chips avanzados</MU_AdvancedChips.label>
+	<!-- EN: advanced mechanoid chips -->
+	<MU_AdvancedChips.description>Fabricación de chips avanzados que potencian a los mecanoides.</MU_AdvancedChips.description>
+
+	<!-- EN: advanced mechanoid modules -->
+	<MU_AdvancedModules.label>módulos avanzados</MU_AdvancedModules.label>
+	<!-- EN: Create advanced mechanoid modules. -->
+	<MU_AdvancedModules.description>Fabricación de módulos avanzados que mejoran a los mecanoides.</MU_AdvancedModules.description>
+
+	<!-- EN: advanced mechanoid armor -->
+	<MU_AdvancedArmor.label>armadura avanzada</MU_AdvancedArmor.label>
+	<!-- EN: Create advanced mechanoid armor. -->
+	<MU_AdvancedArmor.description>Fabricación de armadura avanzada para mecanoides.</MU_AdvancedArmor.description>
+
+	<!-- EN: advanced mechanoid shields -->
+	<MU_AdvancedShields.label>escudos avanzados</MU_AdvancedShields.label>
+	<!-- EN: Create advanced mechanoid shields. -->
+	<MU_AdvancedShields.description>Fabricación de escudos personales avanzados para mecanoides.</MU_AdvancedShields.description>
+
+	<!-- EN: shield booster -->
+	<MU_ShieldBooster.label>potenciador de escudo</MU_ShieldBooster.label>
+	<!-- EN: Create advanced shield boosters that make shield much more durable to damage for a short period of time. -->
+	<MU_ShieldBooster.description>Fabricación de potenciadores de escudo avanzados que aumentan considerablemente la durabilidad del escudo durante un corto período de tiempo.</MU_ShieldBooster.description>
+
+</LanguageData>

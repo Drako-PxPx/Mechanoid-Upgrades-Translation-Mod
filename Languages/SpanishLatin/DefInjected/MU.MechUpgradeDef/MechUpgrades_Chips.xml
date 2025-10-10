@@ -1,0 +1,193 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<!-- Work -->
+	
+	<!-- EN: work chip tier C -->
+	<MU_MechChip_Work_C.label>Chip de trabajo clase C</MU_MechChip_Work_C.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a small work speed increase. -->
+	<MU_MechChip_Work_C.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un pequeño aumento a la velocidad de trabajo.</MU_MechChip_Work_C.description>
+
+	<!-- EN: work chip tier B -->
+	<MU_MechChip_Work_B.label>Chip de trabajo clase B</MU_MechChip_Work_B.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a medium work speed increase. -->
+	<MU_MechChip_Work_B.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un aumento medio a la velocidad de trabajo.</MU_MechChip_Work_B.description>
+
+	<!-- EN: work chip tier A -->
+	<MU_MechChip_Work_A.label>Chip de trabajo clase A</MU_MechChip_Work_A.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a large work speed increase. -->
+	<MU_MechChip_Work_A.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un gran aumento a la velocidad de trabajo.</MU_MechChip_Work_A.description>
+
+	<!-- Speed -->
+
+	<!-- EN: speed chip tier C -->
+	<MU_MechChip_Speed_C.label>Chip de velocidad clase C</MU_MechChip_Speed_C.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a small movement speed increase. -->
+	<MU_MechChip_Speed_C.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un pequeño aumento a la velocidad de movimiento.</MU_MechChip_Speed_C.description>
+
+	<!-- EN: spped chip tier B -->
+	<MU_MechChip_Speed_B.label>Chip de velocidad clase B</MU_MechChip_Speed_B.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a medium movement speed increase. -->
+	<MU_MechChip_Speed_B.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un aumento medio a la velocidad de movimiento.</MU_MechChip_Speed_B.description>
+
+	<!-- EN: speed chip tier A -->
+	<MU_MechChip_Speed_A.label>Chip de velocidad clase A</MU_MechChip_Speed_A.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a large movement speed increase. -->
+	<MU_MechChip_Speed_A.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un gran aumento a la velocidad de movimiento.</MU_MechChip_Speed_A.description>
+
+	<!-- Energy -->
+
+	<!-- EN: energy chip tier C -->
+	<MU_MechChip_Energy_C.label>Chip de eficiencia energética clase C</MU_MechChip_Energy_C.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a small energy usage decrease. -->
+	<MU_MechChip_Energy_C.description>Pequeño chip que puede instalarse en el cerebro de un meca. Reduce ligeramente el consumo de energía.</MU_MechChip_Energy_C.description>
+
+	<!-- EN: energy chip tier B -->
+	<MU_MechChip_Energy_B.label>Chip de eficiencia energética clase B</MU_MechChip_Energy_B.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a medium energy usage decrease. -->
+	<MU_MechChip_Energy_B.description>Pequeño chip que puede instalarse en el cerebro de un meca. Reduce moderadamente el consumo de energía.</MU_MechChip_Energy_B.description>
+
+	<!-- EN: energy chip tier A -->
+	<MU_MechChip_Energy_A.label>Chip de eficiencia energética clase A</MU_MechChip_Energy_A.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a large energy usage decrease. -->
+	<MU_MechChip_Energy_A.description>Pequeño chip que puede instalarse en el cerebro de un meca. Reduce significativamente el consumo de energía.</MU_MechChip_Energy_A.description>
+
+	<!-- Melee -->
+
+	<!-- EN: melee chip tier C -->
+	<MU_MechChip_Melee_C.label>Chip de combate cuerpo a cuerpo clase C</MU_MechChip_Melee_C.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a small melee hit chance increase. -->
+	<MU_MechChip_Melee_C.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un pequeño aumento a la probabilidad de acierto en combate cuerpo a cuerpo.</MU_MechChip_Melee_C.description>
+
+	<!-- EN: melee chip tier B -->
+	<MU_MechChip_Melee_B.label>Chip de combate cuerpo a cuerpo clase B</MU_MechChip_Melee_B.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a medium melee hit chance increase. -->
+	<MU_MechChip_Melee_B.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un aumento medio a la probabilidad de acierto en combate cuerpo a cuerpo.</MU_MechChip_Melee_B.description>
+
+	<!-- EN: melee chip tier A -->
+	<MU_MechChip_Melee_A.label>Chip de combate cuerpo a cuerpo clase A</MU_MechChip_Melee_A.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a large melee hit chance increase. -->
+	<MU_MechChip_Melee_A.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un gran aumento a la probabilidad de acierto en combate cuerpo a cuerpo.</MU_MechChip_Melee_A.description>
+
+	<!-- Dodge -->
+
+	<!-- EN: dodge chip tier C -->
+	<MU_MechChip_Dodge_C.label>Chip de evasión clase C</MU_MechChip_Dodge_C.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a small melee dodge chance increase. -->
+	<MU_MechChip_Dodge_C.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un pequeño aumento a la probabilidad de esquivar ataques cuerpo a cuerpo.</MU_MechChip_Dodge_C.description>
+
+	<!-- EN: dodge chip tier B -->
+	<MU_MechChip_Dodge_B.label>Chip de evasión clase B</MU_MechChip_Dodge_B.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a medium melee dodge chance increase. -->
+	<MU_MechChip_Dodge_B.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un aumento medio a la probabilidad de esquivar ataques cuerpo a cuerpo.</MU_MechChip_Dodge_B.description>
+
+	<!-- EN: dodge chip tier A -->
+	<MU_MechChip_Dodge_A.label>Chip de evasión clase A</MU_MechChip_Dodge_A.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a large melee dodge chance increase. -->
+	<MU_MechChip_Dodge_A.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un gran aumento a la probabilidad de esquivar ataques cuerpo a cuerpo.</MU_MechChip_Dodge_A.description>
+
+	<!-- Accuracy -->
+
+	<!-- EN: accuracy chip tier C -->
+	<MU_MechChip_Ranged_C.label>Chip de precisión clase C</MU_MechChip_Ranged_C.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a small shooting accuracy increase. -->
+	<MU_MechChip_Ranged_C.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un pequeño aumento a la precisión de disparo.</MU_MechChip_Ranged_C.description>
+
+	<!-- EN: accuracy chip tier B -->
+	<MU_MechChip_Ranged_B.label>Chip de precisión clase B</MU_MechChip_Ranged_B.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a medium shooting accuracy increase. -->
+	<MU_MechChip_Ranged_B.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un aumento medio a la precisión de disparo.</MU_MechChip_Ranged_B.description>
+
+	<!-- EN: accuracy chip tier A -->
+	<MU_MechChip_Ranged_A.label>Chip de precisión clase A</MU_MechChip_Ranged_A.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a large shooting accuracy increase. -->
+	<MU_MechChip_Ranged_A.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un gran aumento a la precisión de disparo.</MU_MechChip_Ranged_A.description>
+
+	<!-- Reload -->
+
+	<!-- EN: reload chip tier C -->
+	<MU_MechChip_Reload_C.label>Chip de recarga clase C</MU_MechChip_Reload_C.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a small reload speed increase. -->
+	<MU_MechChip_Reload_C.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un pequeño aumento a la velocidad de recarga.</MU_MechChip_Reload_C.description>
+
+	<!-- EN: reload chip tier B -->
+	<MU_MechChip_Reload_B.label>Chip de recarga clase B</MU_MechChip_Reload_B.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a medium reload speed increase. -->
+	<MU_MechChip_Reload_B.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un aumento medio a la velocidad de recarga.</MU_MechChip_Reload_B.description>
+
+	<!-- EN: reload chip tier A -->
+	<MU_MechChip_Reload_A.label>Chip de recarga clase A</MU_MechChip_Reload_A.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a large reload speed increase. -->
+	<MU_MechChip_Reload_A.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un gran aumento a la velocidad de recarga.</MU_MechChip_Reload_A.description>
+
+	<!-- Aiming -->
+
+	<!-- EN: aiming chip tier C -->
+	<MU_MechChip_Aiming_C.label>Chip de apuntado clase C</MU_MechChip_Aiming_C.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a small aiming speed increase. -->
+	<MU_MechChip_Aiming_C.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un pequeño aumento a la velocidad de apuntado.</MU_MechChip_Aiming_C.description>
+
+	<!-- EN: aiming chip tier B -->
+	<MU_MechChip_Aiming_B.label>Chip de apuntado clase B</MU_MechChip_Aiming_B.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a medium aiming speed increase. -->
+	<MU_MechChip_Aiming_B.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un aumento medio a la velocidad de apuntado.</MU_MechChip_Aiming_B.description>
+
+	<!-- EN: aiming chip tier A -->
+	<MU_MechChip_Aiming_A.label>Chip de apuntado clase A</MU_MechChip_Aiming_A.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a large aiming speed increase. -->
+	<MU_MechChip_Aiming_A.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un gran aumento a la velocidad de apuntado.</MU_MechChip_Aiming_A.description>
+
+	<!-- Range -->
+
+	<!-- EN: range increase chip tier A -->
+	<MU_MechChip_Range_A.label>chip de rango clase A</MU_MechChip_Range_A.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a large ranged weapon range increase. -->
+	<MU_MechChip_Range_A.description>Un chip pequeño que puedo ser instalado en el cerebro del mecanoide. Aumenta significativamente al alcance del arma del mecanoide</MU_MechChip_Range_A.description>
+	
+	<!-- EN: range increase chip tier B -->
+	<MU_MechChip_Range_B.label>chip de rango clase B</MU_MechChip_Range_B.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a medium ranged weapon range increase. -->
+	<MU_MechChip_Range_B.description>Un chip pequeño que puedo ser instalado en el cerebro del mecanoide. Aumenta moderadamente al alcance del arma del mecanoide</MU_MechChip_Range_B.description>
+	
+	<!-- EN: range increase chip tier C -->
+	<MU_MechChip_Range_C.label>chip de rango clase C</MU_MechChip_Range_C.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a a small ranged weapon range increase. -->
+	<MU_MechChip_Range_C.description>Un chip pequeño que puedo ser instalado en el cerebro del mecanoide. Aumenta ligeramente al alcance del arma del mecanoide</MU_MechChip_Range_C.description>
+
+	<!-- Medical -->
+
+	<!-- EN: medical chip tier B -->
+	<MU_MechChip_Medical_B.label>Chip médico clase B</MU_MechChip_Medical_B.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a medium increase to all medical characteristics. -->
+	<MU_MechChip_Medical_B.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un aumento medio a todas las características médicas.</MU_MechChip_Medical_B.description>
+
+	<!-- EN: medical chip tier A -->
+	<MU_MechChip_Medical_A.label>Chip médico clase A</MU_MechChip_Medical_A.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a large increase to all medical characteristics. -->
+	<MU_MechChip_Medical_A.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un gran aumento a todas las características médicas.</MU_MechChip_Medical_A.description>
+
+	<!-- Production -->
+
+	<!-- EN: production chip tier A -->
+	<MU_MechChip_Production_A.label>Chip de producción clase A</MU_MechChip_Production_A.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a work speed increase and increases quality of things created by mechanoid. -->
+	<MU_MechChip_Production_A.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un aumento a la velocidad de trabajo y mejora en un nivel la calidad de los objetos creados por el meca.</MU_MechChip_Production_A.description>
+
+	<!-- EN: production chip tier B -->
+	<MU_MechChip_Production_B.label>Chip de producción clase B</MU_MechChip_Production_B.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a work speed increase. -->
+	<MU_MechChip_Production_B.description>Pequeño chip que puede instalarse en el cerebro de un meca. Otorga un aumento a la velocidad de trabajo.</MU_MechChip_Production_B.description>
+
+	<!-- Gastro-analize -->
+
+	<!-- EN: gastro-analize chip tier A -->
+	<MU_MechChip_GastroAnalize_A.label>Chip de gastroanálisis clase A</MU_MechChip_GastroAnalize_A.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a cooking speed increase and prevents food poisoning. -->
+	<MU_MechChip_GastroAnalize_A.description>Pequeño chip que puede instalarse en el cerebro de un meca. Aumenta la velocidad de cocina y previene el envenenamiento por alimentos.</MU_MechChip_GastroAnalize_A.description>
+
+	<!-- EN: gastro-analize chip tier B -->
+	<MU_MechChip_GastroAnalize_B.label>Chip de gastroanálisis clase B</MU_MechChip_GastroAnalize_B.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Gives a cooking speed increase and decreases food poisoning chance. -->
+	<MU_MechChip_GastroAnalize_B.description>Pequeño chip que puede instalarse en el cerebro de un meca. Aumenta la velocidad de cocina y reduce la probabilidad de envenenamiento por alimentos.</MU_MechChip_GastroAnalize_B.description>
+
+</LanguageData>

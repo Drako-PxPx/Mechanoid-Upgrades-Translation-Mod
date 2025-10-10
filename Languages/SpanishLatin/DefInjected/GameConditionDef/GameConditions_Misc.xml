@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: reinforced mechs -->
+  <MU_MechAdvancement.label>Mecanoides mejorados</MU_MechAdvancement.label>
+  <!-- EN: All mechanoids are upgraded. -->
+  <MU_MechAdvancement.description>Todos los mecanoides han sido mejorados.</MU_MechAdvancement.description>
+  <!-- EN: all mechanoids will be upgraded -->
+  <MU_MechAdvancement.descriptionFuture>Todos los mecanoides serán mejorados.</MU_MechAdvancement.descriptionFuture>
+  <MU_MechAdvancement.endMessage>Los mecanoides modificados están retirándose.</MU_MechAdvancement.endMessage>
+  <!-- EN: All mechanoids now have upgrades. -->
+  <MU_MechAdvancement.letterText>Todos los mecanoides ahora cuentan con mejoras instaladas.</MU_MechAdvancement.letterText>
+  
+</LanguageData>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!--Mech upgrader-->
+  <!-- EN: Not controlled -->
+  <MU_IsNotControlled>No controlado</MU_IsNotControlled>
+  <!-- EN: Not mechanitor -->
+  <MU_IsNotMechanitor>No es mecanitor</MU_IsNotMechanitor>
+  <!-- EN: No mechanoids -->
+  <MU_NoPawns>No hay mecha-noides</MU_NoPawns>
+  <!-- EN: No mechanitor -->
+  <MU_NoMechanitor>No hay mecanitor</MU_NoMechanitor>
+
+  <!--Reload-->
+  <!-- EN: Cannot manipulate-->
+  <MU_CannotReload_CannotManipulate>No se puede recargar: incapaz de manipular</MU_CannotReload_CannotManipulate>
+  <!-- EN: Cannot hold enough resource -->
+  <MU_CannotReload_NoStackSpace>No se puede recargar: no hay espacio suficiente</MU_CannotReload_NoStackSpace>
+  <!-- EN: no enough resource -->
+  <MU_CannotReload_NoEnoughAmmo>No se puede recargar: recurso insuficiente {0}</MU_CannotReload_NoEnoughAmmo>
+
+  <!--Upgrader report-->
+  <!-- EN: No enough free upgradability -->
+  <MU_CannotAdd_NotEnoughPoints>No hay puntos de mejora suficientes</MU_CannotAdd_NotEnoughPoints>
+  <!-- EN: Wrong mech weight class -->
+  <MU_CannotAdd_WrongMechClass>Clase de mecha-noide incorrecta</MU_CannotAdd_WrongMechClass>
+  <!-- EN: Mech is too large -->
+  <MU_CannotAdd_BiggerSize>Mecha-noide demasiado grande</MU_CannotAdd_BiggerSize>
+  <!-- EN: Mech is too small -->
+  <MU_CannotAdd_SmallerSize>Mecha-noide demasiado pequeño</MU_CannotAdd_SmallerSize>
+  <!-- EN: Wrong mech -->
+  <MU_CannotAdd_WrongMech>No se puede instalar en este mecha-noide</MU_CannotAdd_WrongMech>
+  <!-- EN: Has same upgrade -->
+  <MU_CannotAdd_SameUpgrade>La modificación ya está instalada</MU_CannotAdd_SameUpgrade>
+  <!-- EN: Has conflicting upgrade: {0} -->
+  <MU_CannotAdd_SameTags>Conflicto con otra modificación: {0}</MU_CannotAdd_SameTags>
+  <!-- EN: No required body part -->
+  <MU_CannotAdd_NoRequiredBodyPart>No hay parte del cuerpo requerida</MU_CannotAdd_NoRequiredBodyPart>
+  <!-- EN: Has conflicting body part -->
+  <MU_CannotAdd_HaveConflictingBodyPart>Hay una parte del cuerpo en conflicto</MU_CannotAdd_HaveConflictingBodyPart>
+  <!-- EN: Cannot do required work type -->
+  <MU_CannotAdd_NoRequiredWorkType>No puede realizar el tipo de trabajo requerido</MU_CannotAdd_NoRequiredWorkType>
+  <!-- EN: Can do conflicting work type -->
+  <MU_CannotAdd_HaveConflictingWorkType>Realiza un tipo de trabajo en conflicto</MU_CannotAdd_HaveConflictingWorkType>
+  <!-- EN: Isn't worker mechanoid -->
+  <MU_CannotAdd_IsNotWorker>No es un mecanoide trabajador</MU_CannotAdd_IsNotWorker>
+  <!-- EN: Is worker mechanoid -->
+  <MU_CannotAdd_IsWorker>Es un mecanoide trabajador</MU_CannotAdd_IsWorker>
+  <!-- EN: Wrong mech -->
+  <MU_CannotAdd_IsNotRangedFighter>No puede luchar a distancia</MU_CannotAdd_IsNotRangedFighter>
+  <!-- EN: Wrong mech -->
+  <MU_CannotAdd_IsRangedFighter>Lucha a distancia</MU_CannotAdd_IsRangedFighter>
+  <!-- EN: No shield -->
+  <MU_CannotAdd_NoShieldComp>No tiene escudo</MU_CannotAdd_NoShieldComp>
+  <!-- EN: Has shield -->
+  <MU_CannotAdd_HasShieldComp>Tiene escudo</MU_CannotAdd_HasShieldComp>
+
+  <!--Ability cooldown-->
+  <!-- EN: Ability on cooldown -->
+  <MU_OnCooldown>En recarga</MU_OnCooldown>
+
+  <!--Sets-->
+  <!-- EN: Some upgrades from this set cannot be installed on this mechanoid -->
+  <MU_CannotAddSet_CannotAddUpgrade>Algunas modificaciones de este conjunto no se pueden instalar en este mecanoide</MU_CannotAddSet_CannotAddUpgrade>
+  <!-- EN: No enough upgrades for the whole set -->
+  <MU_CannotAddSet_NoUpgrade>No hay modificaciones suficientes para instalar todo el conjunto</MU_CannotAddSet_NoUpgrade>
+  
+</LanguageData>

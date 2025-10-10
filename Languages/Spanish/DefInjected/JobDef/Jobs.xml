@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: changing upgrades at TargetA.. -->
+  <MU_ConfigureUpgrades.reportString>cambiando modificaciones TargetA</MU_ConfigureUpgrades.reportString>
+  
+  <!-- EN: banking TargetA. -->
+  <MU_CarryUpgradeToStorage.reportString>almacenando TargetA</MU_CarryUpgradeToStorage.reportString>
+  
+  <!-- EN: reloading using TargetA. -->
+  <MU_ReloadUpgrade.reportString>recargando, usando TargetA</MU_ReloadUpgrade.reportString>
+  
+</LanguageData>

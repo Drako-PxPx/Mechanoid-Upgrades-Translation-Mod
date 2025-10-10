@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<!--  -->
+
+	<!-- EN: militor upgrade pack -->
+	<MU_UpgradePack_Militor.label>paquete de mejoras para militor</MU_UpgradePack_Militor.label>
+	<!-- EN: Pack of different upgrades for militor.\nAlso contains remote controle module that allows control outside of mechanitor command range. -->
+	<MU_UpgradePack_Militor.description>Paquete con diversas mejoras para el militor.\nTambién incluye un módulo de control remoto que permite operar fuera del rango de mando del mecanitor.</MU_UpgradePack_Militor.description>
+
+	<!-- EN: scyther upgrade pack -->
+	<MU_UpgradePack_Scyther.label>paquete de mejoras para segador</MU_UpgradePack_Scyther.label>
+	<!-- EN: Pack of different upgrades for scyther.\nAlso contains remote controle module that allows control outside of mechanitor command range. -->
+	<MU_UpgradePack_Scyther.description>Paquete con diversas mejoras para el segador.\nTambién incluye un módulo de control remoto que permite operar fuera del rango de mando del mecanitor.</MU_UpgradePack_Scyther.description>
+
+	<!-- EN: tesseron upgrade pack -->
+	<MU_UpgradePack_Tesseron.label>paquete de mejoras para tesseron</MU_UpgradePack_Tesseron.label>
+	<!-- EN: Pack of different upgrades for tesseron.\nAlso contains remote controle module that allows control outside of mechanitor command range. -->
+	<MU_UpgradePack_Tesseron.description>Paquete con diversas mejoras para el tesseron.\nTambién incluye un módulo de control remoto que permite operar fuera del rango de mando del mecanitor.</MU_UpgradePack_Tesseron.description>
+
+	<!-- Small -->
+
+	<!-- EN: remote control chip -->
+	<MU_RemoteControlChip.label>chip de control remoto</MU_RemoteControlChip.label>
+	<!-- EN: A small chip, that can be installed into mechanoid brain. Mechanoid with it can be controlled even outside of mechanitor command range. -->
+	<MU_RemoteControlChip.description>Pequeño chip que se instala en el cerebro de un mecanoide. Permite que el mecanoide sea controlado incluso fuera del rango de mando del mecanitor.</MU_RemoteControlChip.description>
+
+</LanguageData>

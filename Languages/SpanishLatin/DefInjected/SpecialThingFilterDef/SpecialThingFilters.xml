@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: allow A tier -->
+  <MU_AllowATier.label>permitir clase A</MU_AllowATier.label>
+  <!-- EN: Allow upgrades of A tier. -->
+  <MU_AllowATier.description>Permite modificaciones de clase A</MU_AllowATier.description>
+  
+  <!-- EN: allow B tier -->
+  <MU_AllowBTier.label>permitir clase B</MU_AllowBTier.label>
+  <!-- EN: Allow upgrades of B tier. -->
+  <MU_AllowBTier.description>Permite modificaciones de clase B</MU_AllowBTier.description>
+  
+  <!-- EN: allow corpses with upgrades -->
+  <MU_AllowCorpsesWithUpgrades.label>Permitir cuerpos con modificaciones</MU_AllowCorpsesWithUpgrades.label>
+  <!-- EN: Allow dead bodies of mechanoids with upgrades. -->
+  <MU_AllowCorpsesWithUpgrades.description>Permite mecanoides muertos con modificaciones</MU_AllowCorpsesWithUpgrades.description>
+  
+  <!-- EN: allow C tier -->
+  <MU_AllowCTier.label>permitir clase C</MU_AllowCTier.label>
+  <!-- EN: Allow upgrades of C tier. -->
+  <MU_AllowCTier.description>Permite modificaciones de clase C</MU_AllowCTier.description>
+  
+  <!-- EN: allow tierless -->
+  <MU_AllowNonTier.label>permitir sin clase</MU_AllowNonTier.label>
+  <!-- EN: Allow upgrades without tier. -->
+  <MU_AllowNonTier.description>Permite las modificaciones que no tengan ninguna clase o nivel</MU_AllowNonTier.description>
+  
+</LanguageData>

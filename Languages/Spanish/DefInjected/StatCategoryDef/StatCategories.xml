@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Offsets from upgrade -->
+  <MU_MechUpgrade_Offsets.label>Bonificaciones de la mejora</MU_MechUpgrade_Offsets.label>
+
+  <!-- EN: Factors from upgrade -->
+  <MU_MechUpgrade_Factors.label>Modificadores de la mejora</MU_MechUpgrade_Factors.label>
+
+  <!-- EN: Mechanoid upgrade -->
+  <MU_MechUpgrades.label>Mejora de mecanoide</MU_MechUpgrades.label>
+
+
+</LanguageData>

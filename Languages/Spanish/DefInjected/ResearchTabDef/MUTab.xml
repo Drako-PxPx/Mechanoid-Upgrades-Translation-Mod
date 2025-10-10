@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	
+	<!-- EN: mechanoid upgrades -->
+	<MU.label>mejoras mecanoides</MU.label>
+	<!-- EN: Mechanoid upgrades -->
+	<MU.generalTitle>Mejoras mecanoides</MU.generalTitle>
+	<!-- EN: Unlock mechanoid-related technologies by researching at a research bench. -->
+	<MU.generalDescription>Desbloquea módulos de modificación para mecanoides.</MU.generalDescription>
+	
+</LanguageData>

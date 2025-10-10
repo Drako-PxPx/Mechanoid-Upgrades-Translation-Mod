@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	
+	<!-- Ranged -->
+	
+	<!-- EN: ranged damage module tier A -->
+	<MU_Module_Ranged_A.label>modulo de daño a distancia clase A</MU_Module_Ranged_A.label>
+	<!-- EN: A special module, that can be installed into mechanoid ammo control system, giving a large ranged damage increase. -->
+	<MU_Module_Ranged_A.description>Modulo especial que puede instalarse en el sistema de control de municion del mecanoide. Otorga un gran aumento al daño a distancia.</MU_Module_Ranged_A.description>
+
+	<!-- EN: ranged damage module tier B -->
+	<MU_Module_Ranged_B.label>modulo de daño a distancia clase B</MU_Module_Ranged_B.label>
+	<!-- EN: A special module, that can be installed into mechanoid ammo control system, giving a medium ranged damage increase. -->
+	<MU_Module_Ranged_B.description>Modulo especial que puede instalarse en el sistema de control de municion del mecanoide. Otorga un aumento moderado al daño a distancia.</MU_Module_Ranged_B.description>
+
+	<!-- EN: ranged damage module tier C -->
+	<MU_Module_Ranged_C.label>modulo de daño a distancia clase C</MU_Module_Ranged_C.label>
+	<!-- EN: A special module, that can be installed into mechanoid ammo control system, giving a small ranged damage increase. -->
+	<MU_Module_Ranged_C.description>Modulo especial que puede instalarse en el sistema de control de municion del mecanoide. Otorga un pequeño aumento al daño a distancia.</MU_Module_Ranged_C.description>
+
+	<!-- Melee -->
+
+	<!-- EN: melee damage module tier A -->
+	<MU_Module_Melee_A.label>modulo de daño cuerpo a cuerpo clase A</MU_Module_Melee_A.label>
+	<!-- EN: A special module, that can be installed into mechanoid, giving a large melee damage increase. -->
+	<MU_Module_Melee_A.description>Modulo especial para mecanoides. Aumenta considerablemente el daño cuerpo a cuerpo.</MU_Module_Melee_A.description>
+
+	<!-- EN: melee damage module tier B -->
+	<MU_Module_Melee_B.label>modulo de daño cuerpo a cuerpo clase B</MU_Module_Melee_B.label>
+	<!-- EN: A special module, that can be installed into mechanoid, giving a medium melee damage increase. -->
+	<MU_Module_Melee_B.description>Modulo especial para mecanoides. Aumenta moderadamente el daño cuerpo a cuerpo.</MU_Module_Melee_B.description>
+
+	<!-- EN: melee damage module tier C -->
+	<MU_Module_Melee_C.label>modulo de daño cuerpo a cuerpo clase C</MU_Module_Melee_C.label>
+	<!-- EN: A special module, that can be installed into mechanoid, giving a small melee damage increase. -->
+	<MU_Module_Melee_C.description>Modulo especial para mecanoides. Aumenta ligeramente el daño cuerpo a cuerpo.</MU_Module_Melee_C.description>
+
+	<!-- Repair -->
+
+	<!-- EN: repair module tier A -->
+	<MU_Module_Repair_A.label>modulo de reparacion clase A</MU_Module_Repair_A.label>
+	<!-- EN: A special module, that can be installed into mechanoid repair system, making it more efficient. -->
+	<MU_Module_Repair_A.description>Modulo especial que puede instalarse en el sistema de reparacion del mecanoide. Mejora notablemente la eficiencia de reparacion.</MU_Module_Repair_A.description>
+
+	<!-- EN: repair module tier B -->
+	<MU_Module_Repair_B.label>modulo de reparacion clase B</MU_Module_Repair_B.label>
+	<!-- EN: A special module, that can be installed into mechanoid repair system, making it more efficient. -->
+	<MU_Module_Repair_B.description>Modulo especial que puede instalarse en el sistema de reparacion del mecanoide. Mejora moderadamente la eficiencia de reparacion.</MU_Module_Repair_B.description>
+
+	<!-- EN: repair module tier C -->
+	<MU_Module_Repair_C.label>modulo de reparacion clase C</MU_Module_Repair_C.label>
+	<!-- EN: A special module, that can be installed into mechanoid repair system, making it more efficient. -->
+	<MU_Module_Repair_C.description>Modulo especial que puede instalarse en el sistema de reparacion del mecanoide. Mejora ligeramente la eficiencia de reparacion.</MU_Module_Repair_C.description>
+
+	<!-- Shield -->
+
+	<!-- EN: shield module tier A -->
+	<MU_Module_Shield_A.label>modulo de escudo clase A</MU_Module_Shield_A.label>
+	<!-- EN: A special module, that can be installed into mechanoid shield core, giving a large max energy increase. -->
+	<MU_Module_Shield_A.description>Modulo especial que puede instalarse en el nucleo de escudo del mecanoide. Proporciona un gran aumento de la energia maxima del escudo.</MU_Module_Shield_A.description>
+
+	<!-- EN: shield module tier B -->
+	<MU_Module_Shield_B.label>modulo de escudo clase B</MU_Module_Shield_B.label>
+	<!-- EN: A special module, that can be installed into mechanoid shield core, giving a medium max energy increase. -->
+	<MU_Module_Shield_B.description>Modulo especial que puede instalarse en el nucleo de escudo del mecanoide. Proporciona un aumento moderado de la energia maxima del escudo.</MU_Module_Shield_B.description>
+
+	<!-- EN: shield module tier C -->
+	<MU_Module_Shield_C.label>modulo de escudo clase C</MU_Module_Shield_C.label>
+	<!-- EN: A special module, that can be installed into mechanoid shield core, giving a small max energy increase. -->
+	<MU_Module_Shield_C.description>Modulo especial que puede instalarse en el nucleo de escudo del mecanoide. Proporciona un pequeño aumento de la energia maxima del escudo.</MU_Module_Shield_C.description>
+
+	<!-- Robust -->
+
+	<!-- EN: durability module -->
+	<MU_Module_Robust.label>modulo de durabilidad</MU_Module_Robust.label>
+	<!-- EN: A special module, that can be installed into mechanoid, increasing durability. -->
+	<MU_Module_Robust.description>Modulo especial para mecanoides. Aumenta la durabilidad general de todos los sistemas.</MU_Module_Robust.description>
+
+	<!-- Invisibility -->
+
+	<!-- EN: invisibility module -->
+	<MU_InvisibilityModule.label>modulo de invisibilidad</MU_InvisibilityModule.label>
+	<!-- EN: A special module, that can be installed into mechanoid, giving an ability to become invisible. The module uses revenant spine to manipulate the visual centers of those nearby, letting the user pass unnoticed. -->
+	<MU_InvisibilityModule.description>Modulo especial para mecanoides. Utiliza la columna del revenant para alterar los centros visuales de quienes estan cerca, permitiendo al usuario volverse invisible por un corto tiempo.</MU_InvisibilityModule.description>
+
+</LanguageData>

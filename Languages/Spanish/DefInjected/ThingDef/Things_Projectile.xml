@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<!-- EN: frag grenade -->
+	<MU_FragGrenade.label>granada de fragmentación</MU_FragGrenade.label>
+	
+	<!-- EN: incendiary grenade -->
+	<MU_IncendiaryGrenade.label>granada incendiaria</MU_IncendiaryGrenade.label>
+	
+	<!-- EN: EMP grenade -->
+	<MU_EMPGrenade.label>granada EMP</MU_EMPGrenade.label>
+
+</LanguageData>

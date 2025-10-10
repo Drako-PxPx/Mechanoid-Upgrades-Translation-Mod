@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: system merger -->
+  <MU_SystemMerger.label>fusionador de sistemas</MU_SystemMerger.label>
+  <!-- EN: A special device that can be installed into mechanoid, allowing to connect and merge systems with another mechanoid, boosting its data processing and mobility, while reducing incoming damage by acting as backup for critical subsystems. Should the connection end prematurely by broadcaster's death, the receiver will suffer from severe system disruption. -->
+  <MU_SystemMerger.description>Dispositivo especial que puede instalarse en un mecanoide. Permite conectarse y fusionar sistemas con otro mecanoide, aumentando su procesamiento de datos, movilidad y reduciendo el daño recibido al actuar como respaldo para los subsistemas críticos. Si la conexión se interrumpe prematuramente por la muerte del emisor, el receptor sufrirá una grave disrupción del sistema.</MU_SystemMerger.description>
+
+  <!-- EN: propulsor amplifier -->
+  <MU_PropulsorAmplifier.label>amplificador de propulsor</MU_PropulsorAmplifier.label>
+  <!-- EN: Amplifier for mechanoid propulsion engine. Increases speed and carried mass, but also consumes additional energy. -->
+  <MU_PropulsorAmplifier.description>Amplificador para el motor de propulsión de un mecanoide. Aumenta la velocidad y la capacidad de carga, pero también consume más energía.</MU_PropulsorAmplifier.description>
+
+</LanguageData>

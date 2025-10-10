@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: system merge -->
+  <MU_SystemMerge.label>Fusión de sistemas</MU_SystemMerge.label>
+  <!-- EN: Connect and merge systems with another mechanoid, boosting its data processing and mobility, while reducing incoming damage by acting as backup for critical subsystems. Should the connection end prematurely by broadcaster's death, the receiver will suffer from severe system disruption. -->
+  <MU_SystemMerge.description>Conectar y fusionar sistemas con otro mecanoide, lo que mejora su procesamiento de datos y movilidad, a la vez que reduce los daños entrantes al actuar como respaldo para subsistemas críticos. Si la conexión se interrumpe prematuramente por la muerte del transmisor, el receptor sufrirá una grave interrupción del sistema.</MU_SystemMerge.description>
+
+</LanguageData>

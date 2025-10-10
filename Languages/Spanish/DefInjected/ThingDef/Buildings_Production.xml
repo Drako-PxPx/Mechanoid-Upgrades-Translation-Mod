@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: basic upgrades assembler -->
+  <MU_BasicUpgradesAssembler.label>mesa de modificaciones básicas</MU_BasicUpgradesAssembler.label>
+  <!-- EN: A work station where low-tier mechanoid upgrades can be produced. -->
+  <MU_BasicUpgradesAssembler.description>Estación de trabajo donde se pueden producir módulos de modificación de nivel básico para mecanoides.</MU_BasicUpgradesAssembler.description>
+
+  <!-- EN: upgrades fabricator -->
+  <MU_UpgradesFabricator.label>actualizador de módulos</MU_UpgradesFabricator.label>
+  <!-- EN: A work station that allows to fabricate mechanoid upgrades.\n\nRequires specific materials for production of each upgrade. -->
+  <MU_UpgradesFabricator.description>Una estación de trabajo donde módulos de modificación de clase baja pueden ser actualizadas a rango alto</MU_UpgradesFabricator.description>
+
+  <!-- EN: advanced upgrades assembler -->
+  <MU_AdvancedUpgradesAssembler.label>mesa de modificaciones avanzadas</MU_AdvancedUpgradesAssembler.label>
+  <!-- EN: A work station where high-tier mechanoid upgrades can be produced.\n\nHigh-tier upgrades can greatly improve mechanoid characteristics, but require advanced materials. -->
+  <MU_AdvancedUpgradesAssembler.description>Estación de trabajo de alta precisión para producir módulos de modificación avanzadas.\n\nLas modificaciones avanzadas pueden aumentar considerablemente las capacidades de los mecanoides, pero requieren materiales de alto valor para su fabricación.</MU_AdvancedUpgradesAssembler.description>
+
+  <!-- EN: mech upgrader -->
+  <MU_MechUpgrader.label>estación de modificaciones</MU_MechUpgrader.label>
+  <!-- EN: A special pod that can install and uninstall mechanoid upgrades. Requires mechanitor to begin process.\n\nUpgrades for installation should be in storages nearby. -->
+  <MU_MechUpgrader.description>Unidad especial que permite instalar o retirar modificaciones en los mecanoides. Requiere un mecanitor para iniciar el proceso.\n\nLas modificaciones que se deseen instalar deben almacenarse en contenedores cercanos.</MU_MechUpgrader.description>
+
+  <!-- EN: upgrades storage -->
+  <MU_UpgradesStorage.label>almacén de modificaciones</MU_UpgradesStorage.label>
+  <!-- EN: This building can store upgrades and make them available for using, when placed near a mech upgrader.\n\nCan contain up to 6 upgrades. -->
+  <MU_UpgradesStorage.description>Contenedor diseñado para almacenar módulos de modificación y ponerlas a disposición de una estación de modificaciones cercana.\n\nPuede contener hasta 6 módulos.</MU_UpgradesStorage.description>
+
+  <!-- EN: large upgrades storage -->
+  <MU_LargeUpgradesStorage.label>gran almacén de modificaciones</MU_LargeUpgradesStorage.label>
+  <!-- EN: This building can store upgrades and make them available for using, when placed near a mech upgrader.\n\nCan contain up to 18 upgrades. -->
+  <MU_LargeUpgradesStorage.description>Gran contenedor para almacenar módulos de modificación y hacerlas accesibles a una estación de modificaciones cercana.\n\nPuede contener hasta 18 módulos.</MU_LargeUpgradesStorage.description>
+
+  <!-- EN: assembly centrifuge -->
+  <MU_AssemblyCentrifuge.label>centrífuga de ensamblaje</MU_AssemblyCentrifuge.label>
+  <!-- EN: Increases work speed when placed near an upgrades assembler. One assembler can use up to four centrifuges. -->
+  <MU_AssemblyCentrifuge.description>Aumenta la velocidad de trabajo cuando se coloca cerca de una mesa de modificaciones. Cada ensamblador puede aprovechar hasta cuatro centrífugas de ensamblaje simultáneamente.</MU_AssemblyCentrifuge.description>
+
+</LanguageData>

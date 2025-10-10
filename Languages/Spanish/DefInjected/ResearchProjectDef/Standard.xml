@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<!-- EN: standard upgrades -->
+	<MU_StandardUpgrades.label>mejoras estándar</MU_StandardUpgrades.label>
+	<!-- EN: Create and install standard upgrades for mechanoids. -->
+	<MU_StandardUpgrades.description>Crear e instalar mejoras estándar para mecanoides.</MU_StandardUpgrades.description>
+
+	<!-- EN: standard mechanoid chips -->
+	<MU_StandardChips.label>chips estándar</MU_StandardChips.label>
+	<!-- EN: standard mechanoid chips -->
+	<MU_StandardChips.description>Fabricación de chips estándar que potencian a los mecanoides.</MU_StandardChips.description>
+
+	<!-- EN: standard mechanoid modules -->
+	<MU_StandardModules.label>módulos estándar</MU_StandardModules.label>
+	<!-- EN: Create standard mechanoid modules. -->
+	<MU_StandardModules.description>Fabricación de módulos estándar que mejoran a los mecanoides.</MU_StandardModules.description>
+
+	<!-- EN: standard mechanoid armor -->
+	<MU_StandardArmor.label>armadura estándar</MU_StandardArmor.label>
+	<!-- EN: Create standard mechanoid armor. -->
+	<MU_StandardArmor.description>Fabricación de armadura estándar para mecanoides.</MU_StandardArmor.description>
+
+	<!-- EN: standard mechanoid shields -->
+	<MU_StandardShields.label>escudos estándar</MU_StandardShields.label>
+	<!-- EN: Create standard mechanoid shields. -->
+	<MU_StandardShields.description>Fabricación de escudos personales estándar para mecanoides.</MU_StandardShields.description>
+
+	<!-- EN: jump launcher -->
+	<MU_JumpLauncher.label>propulsores de salto</MU_JumpLauncher.label>
+	<!-- EN: Create simple jump launchers for mechanoids. -->
+	<MU_JumpLauncher.description>Fabricación de propulsores de salto simples para mecanoides.</MU_JumpLauncher.description>
+
+	<!-- EN: command repeaters -->
+	<MU_CommandExtenders.label>repetidores de comando</MU_CommandExtenders.label>
+	<!-- EN: Create devices which rebroadcast mechanitor's commands, creating additional control areas. -->
+	<MU_CommandExtenders.description>Fabricación de dispositivos que retransmiten las órdenes del mecanitor, creando zonas de control adicionales.</MU_CommandExtenders.description>
+
+</LanguageData>

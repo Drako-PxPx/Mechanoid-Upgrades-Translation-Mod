@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: haul upgrades -->
+  <MU_HaulToStorage.label>transportar modificaciones</MU_HaulToStorage.label>
+  <!-- EN: banking -->
+  <MU_HaulToStorage.gerund>transportando</MU_HaulToStorage.gerund>
+  <!-- EN: bank -->
+  <MU_HaulToStorage.verb>transportar</MU_HaulToStorage.verb>
+
+  <!-- EN: make upgrades -->
+  <MU_DoBillsUpgradeCrafter.label>fabricar modificaciones</MU_DoBillsUpgradeCrafter.label>
+  <!-- EN: working at -->
+  <MU_DoBillsUpgradeCrafter.gerund>trabajando en</MU_DoBillsUpgradeCrafter.gerund>
+  <!-- EN: work -->
+  <MU_DoBillsUpgradeCrafter.verb>trabajar</MU_DoBillsUpgradeCrafter.verb>
+  
+</LanguageData>

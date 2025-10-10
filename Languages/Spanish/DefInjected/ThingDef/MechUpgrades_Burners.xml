@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mini-burner -->
+  <MU_ChemfuelMiniBurner.label>miniquemador</MU_ChemfuelMiniBurner.label>
+  <!-- EN: A chemfuel-powered mini-burner unit which can be installed into mechanoid. Generates a stream of flame from highly flammable chemfuel, that form flamming pools on the ground. The mini-burner unit requires refueling after every use. -->
+  <MU_ChemfuelMiniBurner.description>Unidad de miniquemador alimentada con quimicombustible que puede instalarse en un mecanoide. Genera una corriente de llamas a partir de quimicombustible altamente inflamable, formando charcos ardientes en el suelo. Requiere recarga después de cada uso.</MU_ChemfuelMiniBurner.description>
+
+  <!-- EN: burner -->
+  <MU_ChemfuelBurner.label>quemador</MU_ChemfuelBurner.label>
+  <!-- EN: A chemfuel-powered burner unit which can be installed into mechanoid. Generates a stream of flame from highly flammable chemfuel, that form flamming pools on the ground. The burner unit can be used twice before refueling. -->
+  <MU_ChemfuelBurner.description>Unidad de quemador alimentada con quimicombustible que puede instalarse en un mecanoide. Genera una corriente de llamas a partir de quimicombustible altamente inflamable, formando charcos ardientes en el suelo. Puede utilizarse dos veces antes de necesitar recarga.</MU_ChemfuelBurner.description>
+
+  <!-- EN: flamethrower -->
+  <MU_ChemfuelFlamethrower.label>lanzallamas</MU_ChemfuelFlamethrower.label>
+  <!-- EN: A chemfuel-powered flamethrower unit which can be installed into mechanoid. Generates a long stream of flame from highly flammable chemfuel, that form flamming pools on the ground. The flamethrower unit can be used five times before refueling. -->
+  <MU_ChemfuelFlamethrower.description>Unidad de lanzallamas alimentada con quimicombustible que puede instalarse en un mecanoide. Genera una larga corriente de llamas a partir de quimicombustible altamente inflamable, formando charcos ardientes en el suelo. Puede utilizarse cinco veces antes de necesitar recarga.</MU_ChemfuelFlamethrower.description>
+
+</LanguageData>

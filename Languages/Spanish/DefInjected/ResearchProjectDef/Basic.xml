@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<!-- EN: basic upgrades -->
+	<MU_BasicUpgrades.label>mejoras básicas</MU_BasicUpgrades.label>
+	<!-- EN: Create and install basic upgrades for mechanoids. -->
+	<MU_BasicUpgrades.description>Crear e instalar mejoras básicas para mecanoides.</MU_BasicUpgrades.description>
+
+	<!-- EN: basic mechanoid chips -->
+	<MU_BasicChips.label>chips básicos</MU_BasicChips.label>
+	<!-- EN: basic mechanoid chips -->
+	<MU_BasicChips.description>Fabricación de chips básicos que potencian a los mecanoides.</MU_BasicChips.description>
+
+	<!-- EN: basic mechanoid modules -->
+	<MU_BasicModules.label>módulos básicos</MU_BasicModules.label>
+	<!-- EN: Create basic mechanoid modules. -->
+	<MU_BasicModules.description>Fabricación de módulos básicos que mejoran a los mecanoides.</MU_BasicModules.description>
+
+	<!-- EN: basic mechanoid armor -->
+	<MU_BasicArmor.label>armadura básica</MU_BasicArmor.label>
+	<!-- EN: Create basic mechanoid armor. -->
+	<MU_BasicArmor.description>Fabricación de armadura básica para mecanoides.</MU_BasicArmor.description>
+
+	<!-- EN: basic mechanoid shields -->
+	<MU_BasicShields.label>escudos básicos</MU_BasicShields.label>
+	<!-- EN: Create basic mechanoid shields. -->
+	<MU_BasicShields.description>Fabricación de escudos personales básicos para mecanoides.</MU_BasicShields.description>
+
+	<!-- EN: built-in burners -->
+	<MU_Burners.label>lanzallamas integrados</MU_Burners.label>
+	<!-- EN: Create compact flamethrowers for mechanoids. -->
+	<MU_Burners.description>Fabricación de lanzallamas compactos para mecanoides.</MU_Burners.description>
+
+	<!-- EN: mechanoid grenades -->
+	<MU_Grenades.label>granadas para mecanoides</MU_Grenades.label>
+	<!-- EN: Create grenades for mechanoids. -->
+	<MU_Grenades.description>Fabricación de granadas para mecanoides.</MU_Grenades.description>
+
+</LanguageData>
