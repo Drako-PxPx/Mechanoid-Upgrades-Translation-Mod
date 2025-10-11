@@ -8,6 +8,7 @@
         <li>1.6</li>
       </supportedVersions>
       <packageId>Resx1983.MechanoidUpgrades</packageId>
+      <steamAppId>3584534245</steamAppId>
       <loadAfter>
         <li>GoGaTio.MechanoidUpgrades</li>
       </loadAfter>
