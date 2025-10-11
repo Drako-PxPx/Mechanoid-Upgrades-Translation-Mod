@@ -15,7 +15,7 @@
   <!-- EN: Generate mechs with upgrades -->
   <MU_Setting_GenerateWithUpgrades>Generar mecas con modificaciones</MU_Setting_GenerateWithUpgrades>
   <!-- EN: Allow mechanoid generation with upgrades. -->
-  <MU_Setting_GenerateWithUpgrades_Desc>¿Se generarán mecanoides con modificaciones?\n\nSolo afecta a los mecanoides antiguos, no a los recolectados en grupos o cultivados en gestadores.</MU_Setting_GenerateWithUpgrades_Desc>
+  <MU_Setting_GenerateWithUpgrades_Desc>¿Se generarán mecanoides con modificaciones?\n\nSolo afecta a los mecanoides antigüos, no a los recolectados en grupos o cultivados en gestadores.</MU_Setting_GenerateWithUpgrades_Desc>
   
   <!-- EN: Chance for generation with upgrades -->
   <MU_Setting_ChanceForUpgrades>Probabilidad de aparecer con modificaciones</MU_Setting_ChanceForUpgrades>
@@ -35,7 +35,7 @@
   <!-- EN: Chance for preset combination -->
   <MU_Setting_CombinationsCommonality>Probabilidad de combinar</MU_Setting_CombinationsCommonality>
   <!-- EN: How often mechanoids will spawn with preset combinations of upgrades. -->
-  <MU_Setting_CombinationsCommonality_Desc>La probabilidad de que se genere un mecanoide con un conjunto predeterminado de modificaciones.\n\n\n\nLa probabilidad de generar combinaciones se calcula después de la probabilidad de las modificaciones.</MU_Setting_CombinationsCommonality_Desc>
+  <MU_Setting_CombinationsCommonality_Desc>La probabilidad de que se genere un mecanoide con un conjunto predeterminado de modificaciones.\n\nLa probabilidad de generar combinaciones se calcula después de la probabilidad de las modificaciones.</MU_Setting_CombinationsCommonality_Desc>
   
   <!-- EN: Extra loot -->
   <MU_Setting_ExtraButcherProducts>Recursos adicionales</MU_Setting_ExtraButcherProducts>
@@ -55,7 +55,7 @@
   <!-- EN: Base upgradability -->
   <MU_Setting_BaseUpgradability>Modificaciones base</MU_Setting_BaseUpgradability>
   <!-- EN: Base upgradability value.\n\nFinal value calculation includes body size and weight class factors. -->
-  <MU_Setting_BaseUpgradability_Desc>Valor base de capacidad de modificación.\n\nAl calcular el valor final, se tienen en cuenta el tamaño del cuerpo y la clase de mecanoide.</MU_Setting_BaseUpgradability_Desc>
+  <MU_Setting_BaseUpgradability_Desc>Valor base de la cantidad de modificaciones permitidas.\n\nAl calcular el valor final, se tienen en cuenta el tamaño del cuerpo y la clase de mecanoide.</MU_Setting_BaseUpgradability_Desc>
   <!-- EN: Warning! Change of value significantly affects balance. -->
   <MU_Setting_BaseUpgradability_Warning>¡Advertencia! Cambiar el valor afectará significativamente el balanceo.</MU_Setting_BaseUpgradability_Warning>
   

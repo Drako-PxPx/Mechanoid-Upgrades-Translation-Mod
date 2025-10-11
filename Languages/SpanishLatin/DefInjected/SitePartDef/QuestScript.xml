@@ -2,9 +2,9 @@
 <LanguageData>
   
   <!-- EN: ancient mechanitor complex -->
-  <MU_AncientComplex_Upgrades.label>Complejo mecanizador antiguo</MU_AncientComplex_Upgrades.label>
+  <MU_AncientComplex_Upgrades.label>Complejo mecanizador antigüo</MU_AncientComplex_Upgrades.label>
   <!-- EN: An ancient complex containing the corpse of a mechanitor. You can try to penetrate this dangerous structure to extract the mechanitor's mechlink for your own use. -->
-  <MU_AncientComplex_Upgrades.description>Un antiguo complejo que contiene una instalación subterránea utilizada por un mecanizador para el ensamblado de modificaciones mecanoides. El lugar está lleno de peligros, pero puedes intentar adentrarte y encontrar las mejoras mecanoides que aún no estén dañadas para usarlas a tu favor.</MU_AncientComplex_Upgrades.description>
+  <MU_AncientComplex_Upgrades.description>Un complejo antigüo que contiene una instalación subterránea utilizada por un mecanizador para el ensamblado de modificaciones mecanoides. El lugar está lleno de peligros, pero puedes intentar adentrarte y encontrar las mejoras mecanoides que aún no estén dañadas para usarlas a tu favor.</MU_AncientComplex_Upgrades.description>
   <!-- EN: Investigating {0}. -->
   <MU_AncientComplex_Upgrades.approachingReportString>Investigando {0}</MU_AncientComplex_Upgrades.approachingReportString>
   <!-- EN: Investigate {0} -->

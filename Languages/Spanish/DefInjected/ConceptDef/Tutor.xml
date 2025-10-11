@@ -4,7 +4,7 @@
   <!-- EN: Mechanoid upgrades -->
   <MU_MechanoidUpgrades.label>Modificaciones mecanoides</MU_MechanoidUpgrades.label>
   <!-- EN: All installed mechanoid upgrades can be seen in the “Upgrades” tab.\n\nResearch "basic upgrades" technology in the "mechanoid upgrades" research tab and build mech upgrader to install upgrades.\n\nEnemy mechs also can arrive upgraded, the amount of their upgrades can be changed in mod settings. -->
-  <MU_MechanoidUpgrades.helpText>Todas las modificaciones de mecanoides instaladas se pueden ver en la pestaña "Mejoras".\n\nInvestiga la tecnología "Mejoras básicas" en la pestaña de investigación "Mejoras de mecanoides" y construye una estación de modificaciones para instalar modificaciones en los mecanoides.\n\nLos mechas enemigos también pueden llegar mejorados; la cantidad de sus modificaciones se puede cambiar en la configuración del mod.</MU_MechanoidUpgrades.helpText>
+  <MU_MechanoidUpgrades.helpText>Todas las modificaciones de mecanoides instaladas se pueden ver en la pestaña "Mejoras".\n\nInvestiga la tecnología "Mejoras básicas" en la pestaña de investigación "Mejoras de mecanoides" y construye una estación de modificaciones para instalar modificaciones en los mecanoides.\n\nLos mecas enemigos también pueden llegar mejorados; la cantidad de sus modificaciones se puede cambiar en la configuración del mod.</MU_MechanoidUpgrades.helpText>
   
   <!-- EN: Upgrades tab -->
   <MU_MechUpgradeTab.label>Pestaña de mejoras</MU_MechUpgradeTab.label>

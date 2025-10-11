@@ -13,7 +13,7 @@
   <MU_IsUpgradableMechanoid_Desc>Este mecanoide puede modificarse.</MU_IsUpgradableMechanoid_Desc>
     
   <!-- EN: Upgrades -->
-  <MU_UpgradesInsideMech>Modificacioens instaladas</MU_UpgradesInsideMech>
+  <MU_UpgradesInsideMech>Modificaciones instaladas</MU_UpgradesInsideMech>
   <!-- EN: Installed upgrades -->
   <MU_UpgradesInsideMech_Desc>Modificaciones que están instaladas en este mecanoide.</MU_UpgradesInsideMech_Desc>
     

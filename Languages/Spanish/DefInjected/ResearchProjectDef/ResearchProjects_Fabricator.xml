@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: upgrades fabricator -->
+  <MU_UpgradeFabricator.label>Actualizador de mejoras</MU_UpgradeFabricator.label>
+  <!-- EN: Create devices which can fabricate lower tier upgrades into higher tiers automatically. -->
+  <MU_UpgradeFabricator.description>Desbloquea la construcción de un actualizador de modificaciones de mecanoides que mejora automáticamente las piezas de nivel inferior a un nivel superior.</MU_UpgradeFabricator.description>
+  <!-- EN:
+    <li>subject->upgrades improver</li>
+    <li>subject_story->improved B tier upgrades into A tier</li>
+    <li>subject_gerund->improving upgrades</li>
+  -->
+  <MU_UpgradeFabricator.generalRules.rulesStrings>
+    <li>subject->mejora de piezas mecánicas</li>
+    <li>subject_story->mejoró las piezas mecánicas de nivel B a nivel A</li>
+    <li>subject_gerund->mejorando piezas mecánicas</li>
+  </MU_UpgradeFabricator.generalRules.rulesStrings>
+  
+</LanguageData>

@@ -7,7 +7,7 @@
     <li>discoveryDesc(discovered==true)->determined the location</li>
   -->
   <MU_OpportunitySite_AncientComplex_Upgrades.questDescriptionRules.rulesStrings>
-    <li>questDescription->Hemos [discoveryDesc] un antiguo complejo cercano que contiene una instalación subterránea que alguna vez fue utilizada por un mecanitor para ensamblar mejoras mecánicas.\n\nExisten muchos tipos de mejoras mecánicas; pueden mejorar el rendimiento de los mecanoides en varios aspectos o incluso otorgarles habilidades especiales adicionales. Si logramos acceder al área subterránea del complejo, podremos intentar buscar y recuperar las mejoras mecánicas que aún no estén dañadas.\n\nTen cuidado: este tipo de estructuras pueden albergar diversas amenazas, y tu actividad dentro del complejo podría atraer problemas innecesarios.</li>
+    <li>questDescription->Hemos [discoveryDesc] un complejo antigüo cercano que contiene una instalación subterránea que alguna vez fue utilizada por un mecanitor para ensamblar mejoras mecánicas.\n\nExisten muchos tipos de mejoras mecánicas; pueden mejorar el rendimiento de los mecanoides en varios aspectos o incluso otorgarles habilidades especiales adicionales. Si logramos acceder al área subterránea del complejo, podremos intentar buscar y recuperar las mejoras mecánicas que aún no estén dañadas.\n\nTen cuidado: este tipo de estructuras pueden albergar diversas amenazas y tu actividad dentro del complejo podría atraer problemas innecesarios.</li>
     <li>discoveryDesc(discovered==false)->descubierto</li>
     <li>discoveryDesc(discovered==true)->localizado</li>
   </MU_OpportunitySite_AncientComplex_Upgrades.questDescriptionRules.rulesStrings>
@@ -34,7 +34,7 @@
     <li>questName(p=3)->[complexAdj] mecanitor [complex]</li>
     <li>questName->mejoras mecanoides [complex]</li>
     <li>complexAdj->secreto</li>
-    <li>complexAdj->antiguo</li>
+    <li>complexAdj->antigüo</li>
     <li>complexAdj->viejo</li>
     <li>complexAdj->oculto</li>
     <li>complexAdj->polvoriento</li>
